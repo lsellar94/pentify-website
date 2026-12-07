@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Data Integration Best Practices in 2025: What Your Business Needs to Know | Pentify Insights</title>
+<meta name="description" content="In 2025, the difference between companies that scale and those that stall often comes down to one critical capability: data integration. If your business is…">
+<link rel="canonical" href="https://www.pentifyinsights.com/blog/data-integration-best-practices-in-2025-what-your-business-needs-to-know/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Pentify Insights">
+<meta property="og:title" content="Data Integration Best Practices in 2025: What Your Business Needs to Know | Pentify Insights">
+<meta property="og:description" content="In 2025, the difference between companies that scale and those that stall often comes down to one critical capability: data integration. If your business is…">
+<meta property="og:url" content="https://www.pentifyinsights.com/blog/data-integration-best-practices-in-2025-what-your-business-needs-to-know/">
+<meta property="og:image" content="https://www.pentifyinsights.com/assets/blog/covers/data-integration-best-practices-in-2025-what-your-business-needs-to-know.webp">
+<meta property="article:published_time" content="2025-06-02">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&amp;family=Geist:wght@400;500;600&amp;family=Quicksand:wght@300&amp;display=swap" rel="stylesheet">
+<!-- Analytics: paste your GA4 (or other) tag here, once, in /partials or on each page. -->
+<style>
+body{margin:0}
+a{color:inherit}a:hover{opacity:.85}
+.pg *{font-family:inherit;box-sizing:border-box}
+.pg h1,.pg h2,.pg h3,.pg .disp{font-family:Manrope,'Helvetica Neue',Arial,sans-serif}
+.wrap{max-width:1240px;margin:0 auto;padding-left:clamp(20px,5vw,32px);padding-right:clamp(20px,5vw,32px)}
+.eyebrow{margin:0;font-size:13px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:#1F4FD1}
+.sec-h{margin:0;font-size:clamp(34px,5vw,48px);line-height:1.08;font-weight:700;letter-spacing:-.03em}
+.mnav{display:none;position:relative}
+.mnav summary{list-style:none;cursor:pointer;width:44px;height:44px;border-radius:10px;display:flex;align-items:center;justify-content:center}
+.mnav summary::-webkit-details-marker{display:none}
+.mnav summary:focus-visible{outline:2px solid #8FB3FF;outline-offset:2px}
+.mnav .x{display:none}.mnav[open] .x{display:block}.mnav[open] .bars{display:none}
+.mnav-panel{position:absolute;right:0;top:54px;width:min(280px,calc(100vw - 40px));border-radius:16px;padding:10px;display:flex;flex-direction:column;z-index:50;box-shadow:0 18px 40px rgba(14,23,38,.28)}
+.mnav-panel a{padding:13px 14px;border-radius:10px;text-decoration:none;font-size:16px;font-weight:500}
+.mnav-panel a.mcta{margin-top:6px;text-align:center;font-weight:600;border-radius:999px}
+@media (max-width: 760px){.navlink,.navcta{display:none !important}.mnav{display:block}}
+.card{text-decoration:none;color:#0E1726;background:#FFFFFF;border-radius:20px;overflow:hidden;display:flex;flex-direction:column;border:1px solid #DCE2EC;transition:transform .2s ease,box-shadow .2s ease}
+.card:hover{opacity:1;transform:translateY(-3px);box-shadow:0 14px 32px rgba(14,23,38,.08)}
+.card .meta{font-size:13px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:#1F4FD1}
+.card .t{font-family:Manrope,'Helvetica Neue',Arial,sans-serif;font-weight:700;font-size:21px;line-height:1.3;letter-spacing:-.01em}
+.card .x{font-size:15px;line-height:1.6;color:#384152;margin:0}
+.card .d{font-size:14px;color:#566074;margin-top:auto}
+.bgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(320px,100%),1fr));gap:28px}
+@media (min-width: 1040px){.bgrid{grid-template-columns:repeat(3,1fr)}.bgrid .feat{grid-column:span 2}}
+.prose{max-width:720px;margin:0 auto;font-size:18px;line-height:1.75;color:#384152}
+.prose>*{margin:0 0 22px}
+.prose h2{font-size:clamp(26px,3vw,32px);line-height:1.2;color:#0E1726;font-weight:700;letter-spacing:-.02em;margin:52px 0 18px}
+.prose h3{font-size:21px;line-height:1.3;color:#0E1726;font-weight:700;letter-spacing:-.01em;margin:34px 0 12px}
+.prose h2+h3{margin-top:18px}
+.prose strong{color:#0E1726;font-weight:600}
+.prose a{color:#1F4FD1;text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px}
+.prose ul,.prose ol{padding-left:24px}
+.prose li{margin:0 0 10px;padding-left:4px}
+.prose li ul{margin-top:10px}
+.prose li::marker{color:#2457E6}
+.prose .pull{font-family:Manrope,'Helvetica Neue',Arial,sans-serif;font-size:24px;line-height:1.4;font-weight:700;color:#0E1726;letter-spacing:-.015em;border-left:3px solid #2457E6;padding-left:22px;margin:40px 0}
+.prose>p:first-child{font-size:21px;line-height:1.65;color:#0E1726}
+/* keep the footer at the bottom of short pages */
+.pg{min-height:100vh;display:flex;flex-direction:column}
+.pg>div:only-child{flex:1 0 auto;display:flex;flex-direction:column}
+.pg>*,.pg>div:only-child>*{width:100%}
+.pg footer{margin-top:auto}
+.prose li>p{margin:0}
+.prose figure{margin:36px 0}
+.prose blockquote{border-left:3px solid #2457E6;padding-left:22px;margin:32px 0}
+.prose blockquote>*{margin:0 0 10px}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Data Integration Best Practices in 2025: What Your Business Needs to Know", "datePublished": "2025-06-02", "author": {"@type": "Organization", "name": "Pentify Insights"}, "publisher": {"@type": "Organization", "name": "Pentify Insights"}, "mainEntityOfPage": "https://www.pentifyinsights.com/blog/data-integration-best-practices-in-2025-what-your-business-needs-to-know/"}</script>
+</head>
+<body>
+<div class="pg" style="font-family: Geist, 'Helvetica Neue', Arial, sans-serif; color: #0E1726; background: #F4F6FA; width: 100%">
+<header style="background: #282B47">
+<nav aria-label="Main" class="wrap" style="padding-top: 20px; padding-bottom: 20px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px">
+<a href="/" aria-label="Pentify Insights home" style="display: flex; align-items: center; gap: 12px; text-decoration: none; color: #FFFFFF">
+<img src="/assets/logo-white.png" alt="" style="width: 32px; height: 32px; object-fit: contain">
+<span style="font-family: Quicksand, sans-serif; font-weight: 300; font-size: 18px; line-height: 1; letter-spacing: 0.14em; text-transform: uppercase; white-space: nowrap">Pentify Insights</span>
+</a>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 28px; font-size: 15px; font-weight: 500">
+<a class="navlink" href="/about/" style="color: #D4D6E6; text-decoration: none">About</a>
+<a class="navlink" href="/services/" style="color: #D4D6E6; text-decoration: none">Services</a>
+<a class="navlink" href="/partners/" style="color: #D4D6E6; text-decoration: none">For Partners</a>
+<a class="navlink" href="/blog/" aria-current="page" style="color: #FFFFFF; text-decoration: none">Blog</a>
+<a href="https://outlook.office.com/bookwithme/user/869046da27454bfc9edfb1539f2d8866%40pentifyinsights.com?anonymous&amp;ismsaljsauthenabled=true" target="_blank" rel="noopener" class="navcta" style="background: #FFFFFF; color: #282B47; text-decoration: none; padding: 12px 20px; border-radius: 999px">Book a call</a>
+<details class="mnav"><summary aria-label="Menu"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path class="bars" d="M4 7h16M4 12h16M4 17h16"></path><path class="x" d="M6 6l12 12M18 6L6 18"></path></svg></summary><div class="mnav-panel" style="background: #282B47; border: 1px solid #3A3E63"><a href="/about/" style="color: #FFFFFF">About</a><a href="/services/" style="color: #FFFFFF">Services</a><a href="/partners/" style="color: #FFFFFF">For Partners</a><a href="/blog/" style="color: #FFFFFF">Blog</a><a href="https://outlook.office.com/bookwithme/user/869046da27454bfc9edfb1539f2d8866%40pentifyinsights.com?anonymous&amp;ismsaljsauthenabled=true" target="_blank" rel="noopener" class="mcta" style="background: #FFFFFF; color: #282B47">Book a call</a></div></details>
+</div>
+</nav>
+</header>
+<article>
+<section id="top" style="background: #FFFFFF; border-bottom: 1px solid #DCE2EC">
+<div class="wrap" style="padding-top: clamp(40px, 6vw, 72px); padding-bottom: clamp(40px, 6vw, 64px); display: flex; flex-direction: column; gap: 22px; max-width: 1000px">
+<a href="/blog/" style="font-size: 15px; font-weight: 600; color: #1F4FD1; text-decoration: none">← All articles</a>
+<p class="eyebrow">Integration</p>
+<h1 style="margin: 0; font-weight: 700; font-size: clamp(34px, 4vw, 52px); line-height: 1.08; letter-spacing: -0.03em; text-wrap: balance">Data Integration Best Practices in 2025: What Your Business Needs to Know</h1>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px; font-size: 15px; color: #566074"><img src="/assets/logo-white.png" alt="" style="width: 28px; height: 28px; padding: 5px; border-radius: 999px; background: #282B47; object-fit: contain"><span style="color: #0E1726; font-weight: 600">Pentify Insights</span><span>·</span><time datetime="2025-06-02">2 June 2025</time><span>·</span><span>5 min read</span></div>
+</div>
+</section>
+<div class="wrap" style="padding-top: clamp(32px, 5vw, 56px); max-width: 1000px">
+<div style="max-width: 760px; margin: 0 auto; border-radius: 24px; overflow: hidden; background: #E3EBFF"><img src="/assets/blog/covers/data-integration-best-practices-in-2025-what-your-business-needs-to-know.webp" alt="" width="454" height="341" style="display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover"></div>
+</div>
+<div class="wrap" style="padding-top: clamp(40px, 6vw, 64px); padding-bottom: clamp(56px, 8vw, 96px)">
+<div class="prose">
+<p>In 2025, the difference between companies that scale and those that stall often comes down to one critical capability: data integration. If your business is still relying on spreadsheets, siloed systems, or brittle custom code, you're playing catch-up in a world that demands real-time, connected intelligence.</p><p>This article explores the best practices for data integration in 2025. It is written for business owners, COOs, CFOs and operational leads who want to understand how integration unlocks performance, reduces manual work, and sets the foundation for AI readiness.</p><h2>Why Data Integration Still Breaks Businesses</h2><p>Most businesses already have the tools: CRMs, ERPs, financial systems, and reporting platforms. The problem is, those tools often don't talk to each other. Data is copied, rekeyed, extracted manually, or lost entirely.</p><p>Here is what we see across mid-market and emerging businesses:</p><ul><li><p>Sales tracks deals in a CRM, finance logs invoices in Xero or MYOB, and operations runs through an ERP or custom system.</p></li><li><p>Weekly reporting involves manually stitching CSVs or waiting on a developer to run a script.</p></li><li><p>No one trusts the numbers because no one owns the flow of data.</p></li></ul><p>This fragmentation slows everything down: billing, decision-making, forecasting, client service. It also creates risk. If you cannot answer how many active customers you have or what your delivery margin is, it is time to get serious about data integration.</p><h2>What Has Changed in 2025</h2><p>In 2025, integration isn't just about automating data flows. It is about creating the infrastructure that supports live reporting, embedded analytics, and AI-enabled decision-making. The tools have matured, but so have expectations.</p><p>Here is what is new:</p><ul><li><p><strong>Low-code platforms like Make, Workato and Zapier</strong> now support deeper, conditional logic</p></li><li><p><strong>Cloud data warehouses</strong> like Snowflake, BigQuery and Azure Synapse are more affordable and scalable</p></li><li><p><strong>Connectors for major platforms</strong> (e.g. HubSpot, NetSuite, Xero, Salesforce, Scoro) are more reliable and customisable</p></li><li><p><strong>Data governance</strong> is now mandatory for security, compliance and AI-readiness</p></li></ul><p>This is no longer a nice-to-have. The shift to real-time and AI-driven operations means your systems must be integrated, and your data must be trusted.</p><h2>Best Practice <a href="/blog/">#1</a>: Start With the Business Need</h2><p>Too many companies start with the tech. They ask: "Can we connect Xero to Salesforce?" instead of "What decision do we need to make faster or more accurately?"</p><p>Start here:</p><ul><li><p>What business process are we trying to improve?</p></li><li><p>What insights are currently hard to get?</p></li><li><p>What actions are delayed because of manual steps?</p></li></ul><p>Whether it is sales to billing, lead to cash, or cost to serve — define the goal first. Then work backwards to design the integration architecture.</p><h2>Best Practice <a href="/blog/">#2</a>: Design a Single Source of Truth</h2><p>Do not just push data between systems. Build a single source of truth — a central place where data is cleaned, consolidated and transformed.</p><p>This usually means building a modern data warehouse. That becomes the base for all reporting and analytics. No more pulling data from five sources to make a board deck.</p><p>Your SSOT should:</p><ul><li><p>Ingest data from every critical source (CRM, ERP, finance, ops, marketing)</p></li><li><p>Be updated regularly or in real time</p></li><li><p>Store historical records and support analysis across time</p></li><li><p>Be accessible to your team (not just developers)</p></li></ul><h2>Best Practice <a href="/blog/">#3</a>: Use the Right Tools for the Job</h2><h2>There is no universal tool. Choose based on your scale, tech stack and internal capability.</h2><p>Some examples:</p><ul><li><p><strong>Make or Zapier</strong>: Great for quick integrations and small teams</p></li><li><p><strong>Workato or </strong><a href="http://tray.io/" rel="noopener" target="_blank"><strong>Tray.io</strong></a>: Better for conditional logic, multiple systems, and scaling up</p></li><li><p><strong>dbt</strong>: If you're doing serious data transformation and want version control</p></li><li><p><strong>Google Cloud or Azure</strong>: Excellent for cloud data warehousing with scalable compute</p></li><li><p><strong>Power BI, Tableau, ThoughtSpot</strong>: Choose based on user needs and data literacy</p></li></ul><p>Don’t forget security. Use OAuth where possible. Store secrets securely. Monitor API limits and build alerting into your pipelines.</p><h2>Best Practice <a href="/blog/">#4</a>: Build Rules, Not Just Workflows</h2><p>Effective data integration needs business rules. Not everything should sync every time. You might only want to:</p><ul><li><p>Create an invoice in Xero if the deal is marked as won in Salesforce</p></li><li><p>Update a contact if they match a certain tag</p></li><li><p>Push a project into Scoro only if it has an assigned PM and budget</p></li></ul><p>These rules reduce noise, keep data clean, and reflect how the business really operates.</p><p>Work closely with your team to define these rules clearly. Then encode them into your pipelines.</p><h2>Best Practice <a href="/blog/">#5</a>: Document Everything</h2><p>Most integration projects fail later — when the person who built it leaves, or no one knows how it works.</p><p>Document:</p><ul><li><p>What systems are connected</p></li><li><p>What triggers each sync</p></li><li><p>What fields are mapped (and how they are transformed)</p></li><li><p>Who to contact when something breaks</p></li></ul><p>This creates resilience and helps onboard new team members.</p><h2>Best Practice <a href="/blog/">#6</a>: Test Before You Trust</h2><p>Bad integration is worse than no integration. One bad sync can overwrite good data and create chaos. Use sandbox environments. Create tests that simulate real-world data. Validate the output. Include your users in UAT — they’ll spot things the developers won’t.</p><p>Monitor post-launch. Set alerts for failures or anomalies. Build in manual approvals for edge cases if needed.</p><h2>The Payoff: What Integrated Data Delivers</h2><p>When done right, integration transforms how businesses operate.</p><p>Here is what our clients have seen:</p><ul><li><p>Billing time reduced from 4 days to 30 minutes</p></li><li><p>90% fewer manual reports</p></li><li><p>Unified dashboards across ops, sales, and finance</p></li><li><p>Real-time margin tracking</p></li><li><p>More time spent on customers, less on chasing numbers</p></li></ul><p>You can see more in our case studies, like this one: <a href="/blog/designing-a-scalable-data-strategy-for-sustainable-growth/">Designing a Scalable Data Strategy for Sustainable Growth</a></p><h2>Common Mistakes to Avoid</h2><ul><li><p>Syncing too much too fast</p></li><li><p>Not involving business users early enough</p></li><li><p>Failing to align on definitions (e.g. what is a "customer")</p></li><li><p>Not budgeting for maintenance</p></li><li><p>Assuming one tool will solve everything</p></li></ul><p>This work pays off, but it takes planning and focus.</p><h2>Where Pentify Insights Fits In</h2><p>At Pentify, we help Australian businesses connect their systems and use data to drive smarter decisions. We specialise in:</p><ul><li><p>CRM to ERP integrations</p></li><li><p>Xero and financial system automation</p></li><li><p>Cloud data warehouse development</p></li><li><p>Power BI and self-serve analytics</p></li><li><p>Custom integration builds using Make, dbt and more</p></li></ul><p>We’re not here to sell software. We work with what you already use and make it work better. From strategy to build to training, our focus is impact.</p><p>Visit our <a href="/services/">What We Do</a> page to learn more.</p><h2>Call to Action: Ready to Stop Chasing Data?</h2><p>If your team spends more time pulling reports than acting on them, it is time to integrate properly. Data integration is not an IT project. It is an operations upgrade. Let’s connect. We’ll show you how to go from disconnected systems to unified insight. Your data should work for you. We’ll help make that happen.</p><p>Contact us at <a href="/">www.pentifyinsights.com</a>
+</p>
+</div>
+</div>
+</article>
+<section style="background: #EAEEF5; border-top: 1px solid #DCE2EC">
+<div class="wrap" style="padding-top: clamp(56px, 7vw, 88px); padding-bottom: clamp(56px, 7vw, 88px); display: flex; flex-direction: column; gap: 32px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 16px">
+<h2 class="sec-h" style="font-size: clamp(28px, 3.6vw, 40px)">Keep reading</h2>
+<a href="/blog/" style="font-weight: 600; font-size: 16px; text-decoration: none; color: #0E1726; border-bottom: 2px solid #0E1726; padding-bottom: 4px">All articles →</a>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(min(300px, 100%), 1fr)); gap: 24px">
+<a class="card" href="/blog/data-driven-leadership-how-founders-who-rely-only-on-themselves-block-growth/" data-kind="article">
+<img src="/assets/blog/covers/data-driven-leadership-how-founders-who-rely-only-on-themselves-block-growth.webp" alt="" width="454" height="341" loading="lazy" style="display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; background: #E3EBFF">
+<div style="padding: 24px 26px 26px; display: flex; flex-direction: column; gap: 10px; flex: 1">
+<span class="meta">Leadership</span>
+<span class="t">Data-Driven Leadership: How Founders Who Rely Only on Themselves Block Growth</span>
+<p class="x">Most founders start with a clear vision and a belief that no one else can do things quite like they can. When that mindset doesn’t evolve, it quietly becomes a growth killer.</p>
+<span class="d">14 October 2025 · 7 min read</span>
+</div>
+</a>
+<a class="card" href="/blog/from-silo-to-symphony-how-breaking-down-internal-barriers-doubles-data-impact/" data-kind="article">
+<img src="/assets/blog/covers/from-silo-to-symphony-how-breaking-down-internal-barriers-doubles-data-impact.webp" alt="" width="454" height="341" loading="lazy" style="display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; background: #E3EBFF">
+<div style="padding: 24px 26px 26px; display: flex; flex-direction: column; gap: 10px; flex: 1">
+<span class="meta">Strategy</span>
+<span class="t">From Silo to Symphony: How Breaking Down Internal Barriers Doubles Data Impact</span>
+<p class="x">Most organisations say they want to be data driven, but many never reach it. The biggest barrier is not technology. It is the walls inside the business.</p>
+<span class="d">14 October 2025 · 4 min read</span>
+</div>
+</a>
+<a class="card" href="/blog/from-gut-feel-to-data-driven-5-signs-it-s-time-to-change-your-decision-making-model/" data-kind="article">
+<img src="/assets/blog/covers/from-gut-feel-to-data-driven-5-signs-it-s-time-to-change-your-decision-making-model.webp" alt="" width="454" height="341" loading="lazy" style="display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; background: #E3EBFF">
+<div style="padding: 24px 26px 26px; display: flex; flex-direction: column; gap: 10px; flex: 1">
+<span class="meta">Leadership</span>
+<span class="t">From Gut Feel to Data-Driven: 5 Signs It’s Time to Change Your Decision-Making Model</span>
+<p class="x">Gut feel is fast and often good enough early on. As complexity grows, relying on instinct alone becomes a liability. Here are five signs it’s time to change.</p>
+<span class="d">23 September 2025 · 4 min read</span>
+</div>
+</a>
+</div>
+</div>
+</section>
+<section id="book" style="background: #2457E6; color: #FFFFFF">
+<div class="wrap" style="padding-top: clamp(56px, 7vw, 88px); padding-bottom: clamp(56px, 7vw, 88px); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 28px">
+<div style="flex: 1 1 560px; min-width: 0; display: flex; flex-direction: column; gap: 12px">
+<h2 style="margin: 0; font-size: clamp(32px, 4.5vw, 44px); line-height: 1.08; font-weight: 700; letter-spacing: -0.03em">See where your data stands</h2>
+<p style="margin: 0; font-size: 18px; line-height: 1.55; color: #E3EBFF; max-width: 620px">Take our data maturity assessment for an honest snapshot of where you are today and what to tackle first.</p>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 12px">
+<a href="/assessment/" style="background: #FFFFFF; color: #0E1726; text-decoration: none; font-weight: 600; font-size: 17px; padding: 18px 30px; border-radius: 999px">Start the assessment</a>
+<a href="https://outlook.office.com/bookwithme/user/869046da27454bfc9edfb1539f2d8866%40pentifyinsights.com?anonymous&amp;ismsaljsauthenabled=true" target="_blank" rel="noopener" style="color: #FFFFFF; text-decoration: none; font-weight: 600; font-size: 17px; padding: 17px 29px; border-radius: 999px; border: 1px solid #FFFFFF">Book a call</a>
+</div>
+</div>
+</section>
+
+<!-- FOOTER -->
+<footer style="background: #0E1726; color: #D2D9E5">
+<div class="wrap" style="padding-top: 48px; padding-bottom: 48px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 32px; font-size: 15px">
+<div style="display: flex; flex-direction: column; gap: 10px">
+<span style="display: flex; align-items: center; gap: 10px"><img src="/assets/logo-white.png" alt="" style="width: 32px; height: 32px; object-fit: contain"><span style="font-family: Quicksand, sans-serif; font-weight: 300; font-size: 16px; letter-spacing: 0.14em; text-transform: uppercase; color: #FFFFFF">Pentify Insights</span></span>
+<span>Level 1, 9–12 Hood Street<br>Collingwood, Victoria 3066</span>
+</div>
+<nav aria-label="Footer" style="display: flex; flex: none; flex-wrap: wrap; gap: 24px; align-items: center; align-self: flex-start">
+<a href="/about/" style="color: #D2D9E5; text-decoration: none">About</a>
+<a href="/services/" style="color: #D2D9E5; text-decoration: none">Services</a>
+<a href="/partners/" style="color: #D2D9E5; text-decoration: none">For Partners</a>
+<a href="/blog/" style="color: #D2D9E5; text-decoration: none">Blog</a>
+<a href="https://www.linkedin.com/company/99261096/" target="_blank" rel="noopener" aria-label="Pentify Insights on LinkedIn" style="color: #D2D9E5; display: inline-flex; align-items: center; align-self: center"><svg viewBox="0 0 20 20" width="20" height="20" aria-hidden="true" style="display: block"><rect width="20" height="20" rx="4" fill="currentColor"></rect><rect x="4.3" y="8" width="2.6" height="7.7" fill="#0E1726"></rect><circle cx="5.6" cy="5.4" r="1.55" fill="#0E1726"></circle><path d="M9 8h2.5v1.1c.5-.8 1.4-1.3 2.5-1.3 2 0 2.9 1.2 2.9 3.4v4.5h-2.6v-4.1c0-1-.4-1.6-1.3-1.6-.9 0-1.4.6-1.4 1.6v4.1H9z" fill="#0E1726"></path></svg></a>
+</nav>
+<span style="width: 100%; font-size: 13px; color: #95A1B6">© 2026 Pentify Insights. All rights reserved.</span>
+</div>
+</footer>
+</div>
+</body>
+</html>

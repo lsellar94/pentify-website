@@ -62,6 +62,13 @@ a{color:inherit}a:hover{opacity:.85}
 .pg>div:only-child{flex:1 0 auto;display:flex;flex-direction:column}
 .pg>*,.pg>div:only-child>*{width:100%}
 .pg footer{margin-top:auto}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chip{font:inherit;font-size:15px;font-weight:600;padding:10px 18px;border-radius:999px;border:1px solid #CBD3E0;background:#FFFFFF;color:#0E1726;cursor:pointer}
+.chip[aria-pressed="true"]{background:#282B47;border-color:#282B47;color:#FFFFFF}
+.chip:focus-visible,.morebtn:focus-visible{outline:2px solid #2457E6;outline-offset:2px}
+.card[hidden]{display:none}
+.morebtn{font:inherit;font-weight:600;font-size:16px;padding:16px 30px;border-radius:999px;border:1px solid #0E1726;background:transparent;color:#0E1726;cursor:pointer}
+@media (min-width: 1040px){.bgrid .feat{grid-column:auto}}
 </style>
 </head>
 <body>
@@ -93,36 +100,28 @@ a{color:inherit}a:hover{opacity:.85}
 </section>
 <section>
 <div class="wrap" style="padding-top: clamp(48px, 6vw, 72px); padding-bottom: clamp(64px, 8vw, 104px); display: flex; flex-direction: column; gap: 28px">
-<div class="bgrid">
-<a class="card feat" href="/blog/from-silo-to-symphony-how-breaking-down-internal-barriers-doubles-data-impact/">
-<div aria-hidden="true" style="height: 200px; background: #282B47; display: flex; align-items: center; justify-content: center; padding: 16px; overflow: hidden"><svg viewBox="0 0 360 200" style="width: 100%; max-width: 480px; height: auto; display: block; overflow: visible"><rect x="92" y="58" width="36" height="96" rx="8" fill="rgba(255,255,255,.12)" stroke="rgba(255,255,255,.35)"></rect><rect x="101" y="72" width="18" height="8" rx="4" fill="rgba(255,255,255,.28)"></rect><rect x="101" y="94" width="18" height="8" rx="4" fill="rgba(255,255,255,.28)"></rect><rect x="101" y="116" width="18" height="8" rx="4" fill="rgba(255,255,255,.28)"></rect><rect x="162" y="58" width="36" height="96" rx="8" fill="rgba(255,255,255,.12)" stroke="rgba(255,255,255,.35)"></rect><rect x="171" y="72" width="18" height="8" rx="4" fill="rgba(255,255,255,.28)"></rect><rect x="171" y="94" width="18" height="8" rx="4" fill="rgba(255,255,255,.28)"></rect><rect x="171" y="116" width="18" height="8" rx="4" fill="rgba(255,255,255,.28)"></rect><rect x="232" y="58" width="36" height="96" rx="8" fill="rgba(255,255,255,.12)" stroke="rgba(255,255,255,.35)"></rect><rect x="241" y="72" width="18" height="8" rx="4" fill="rgba(255,255,255,.28)"></rect><rect x="241" y="94" width="18" height="8" rx="4" fill="rgba(255,255,255,.28)"></rect><rect x="241" y="116" width="18" height="8" rx="4" fill="rgba(255,255,255,.28)"></rect><path d="M60 106 H300" stroke="#8FB3FF" stroke-width="3" stroke-linecap="round" stroke-dasharray="2 9"></path><circle cx="110" cy="106" r="6" fill="#8FB3FF"></circle><circle cx="180" cy="106" r="6" fill="#8FB3FF"></circle><circle cx="250" cy="106" r="6" fill="#8FB3FF"></circle></svg></div>
+<div class="chips" role="group" aria-label="Filter posts"><button type="button" class="chip" data-filter="all" aria-pressed="true">All (94)</button><button type="button" class="chip" data-filter="article" aria-pressed="false">Articles (76)</button><button type="button" class="chip" data-filter="case" aria-pressed="false">Case studies (13)</button><button type="button" class="chip" data-filter="news" aria-pressed="false">Newsletters (5)</button></div>
+<div class="bgrid" id="posts">
+<a class="card feat" href="/blog/data-driven-leadership-how-founders-who-rely-only-on-themselves-block-growth/" data-kind="article">
+<img src="/assets/blog/covers/data-driven-leadership-how-founders-who-rely-only-on-themselves-block-growth.webp" alt="" width="454" height="341" loading="lazy" style="display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; background: #E3EBFF">
 <div style="padding: 24px 26px 26px; display: flex; flex-direction: column; gap: 10px; flex: 1">
-<span class="meta">Latest · Strategy</span>
-<span class="t" style="font-size: clamp(22px, 2.2vw, 28px); line-height: 1.22; letter-spacing: -0.02em">From Silo to Symphony: How Breaking Down Internal Barriers Doubles Data Impact</span>
-<p class="x">Most organisations say they want to be data driven, but many never reach it. The biggest barrier is not technology. It is the walls inside the business.</p>
-<span class="d">14 October 2025 · 4 min read</span>
-</div>
-</a>
-<a class="card" href="/blog/data-driven-leadership-how-founders-who-rely-only-on-themselves-block-growth/">
-<div aria-hidden="true" style="height: 200px; background: #2457E6; display: flex; align-items: center; justify-content: center; padding: 16px; overflow: hidden"><svg viewBox="0 0 360 200" style="width: 100%; max-width: 440px; height: auto; display: block; overflow: visible"><path d="M180 100 L255 130" stroke="rgba(255,255,255,.28)" stroke-width="2"></path><path d="M180 100 L182 163" stroke="rgba(255,255,255,.28)" stroke-width="2"></path><path d="M180 100 L107 133" stroke="rgba(255,255,255,.28)" stroke-width="2"></path><path d="M180 100 L105 70" stroke="rgba(255,255,255,.28)" stroke-width="2"></path><path d="M180 100 L178 37" stroke="rgba(255,255,255,.28)" stroke-width="2"></path><path d="M180 100 L253 67" stroke="rgba(255,255,255,.28)" stroke-width="2"></path><path d="M255 130 L182 163" stroke="#FFFFFF" stroke-width="2" stroke-dasharray="3 6"></path><path d="M182 163 L107 133" stroke="#FFFFFF" stroke-width="2" stroke-dasharray="3 6"></path><path d="M107 133 L105 70" stroke="#FFFFFF" stroke-width="2" stroke-dasharray="3 6"></path><path d="M105 70 L178 37" stroke="#FFFFFF" stroke-width="2" stroke-dasharray="3 6"></path><path d="M178 37 L253 67" stroke="#FFFFFF" stroke-width="2" stroke-dasharray="3 6"></path><path d="M253 67 L255 130" stroke="#FFFFFF" stroke-width="2" stroke-dasharray="3 6"></path><circle cx="255" cy="130" r="12" fill="rgba(255,255,255,.12)" stroke="rgba(255,255,255,.35)"></circle><circle cx="255" cy="130" r="4" fill="#FFFFFF"></circle><circle cx="182" cy="163" r="12" fill="rgba(255,255,255,.12)" stroke="rgba(255,255,255,.35)"></circle><circle cx="182" cy="163" r="4" fill="#FFFFFF"></circle><circle cx="107" cy="133" r="12" fill="rgba(255,255,255,.12)" stroke="rgba(255,255,255,.35)"></circle><circle cx="107" cy="133" r="4" fill="#FFFFFF"></circle><circle cx="105" cy="70" r="12" fill="rgba(255,255,255,.12)" stroke="rgba(255,255,255,.35)"></circle><circle cx="105" cy="70" r="4" fill="#FFFFFF"></circle><circle cx="178" cy="37" r="12" fill="rgba(255,255,255,.12)" stroke="rgba(255,255,255,.35)"></circle><circle cx="178" cy="37" r="4" fill="#FFFFFF"></circle><circle cx="253" cy="67" r="12" fill="rgba(255,255,255,.12)" stroke="rgba(255,255,255,.35)"></circle><circle cx="253" cy="67" r="4" fill="#FFFFFF"></circle><circle cx="180" cy="100" r="20" fill="#FFFFFF"></circle></svg></div>
-<div style="padding: 24px 26px 26px; display: flex; flex-direction: column; gap: 10px; flex: 1">
-<span class="meta">Leadership</span>
+<span class="meta">Latest · Leadership</span>
 <span class="t">Data-Driven Leadership: How Founders Who Rely Only on Themselves Block Growth</span>
 <p class="x">Most founders start with a clear vision and a belief that no one else can do things quite like they can. When that mindset doesn’t evolve, it quietly becomes a growth killer.</p>
 <span class="d">14 October 2025 · 7 min read</span>
 </div>
 </a>
-<a class="card" href="/blog/why-your-fast-growth-business-is-actually-fragile-the-hidden-data-fault-lines/">
-<div aria-hidden="true" style="height: 200px; background: #E3EBFF; display: flex; align-items: center; justify-content: center; padding: 16px; overflow: hidden"><svg viewBox="0 0 360 200" style="width: 100%; max-width: 440px; height: auto; display: block; overflow: visible"><path d="M50 160 H310" stroke="#CBD3E0" stroke-width="2"></path><rect x="70" y="130" width="24" height="30" rx="5" fill="#CBD3E0"></rect><rect x="108" y="116" width="24" height="44" rx="5" fill="#CBD3E0"></rect><rect x="146" y="108" width="24" height="52" rx="5" fill="#CBD3E0"></rect><rect x="184" y="90" width="24" height="70" rx="5" fill="#CBD3E0"></rect><rect x="222" y="76" width="24" height="84" rx="5" fill="#CBD3E0"></rect><rect x="260" y="56" width="24" height="104" rx="5" fill="#2457E6"></rect><path d="M66 128 C 130 120, 190 92, 300 42" fill="none" stroke="#0E1726" stroke-width="3" stroke-linecap="round"></path><path d="M262 64 l-10 22 l14 8 l-12 26 l10 10 l-8 30" fill="none" stroke="#F07167" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"></path></svg></div>
+<a class="card" href="/blog/from-silo-to-symphony-how-breaking-down-internal-barriers-doubles-data-impact/" data-kind="article">
+<img src="/assets/blog/covers/from-silo-to-symphony-how-breaking-down-internal-barriers-doubles-data-impact.webp" alt="" width="454" height="341" loading="lazy" style="display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; background: #E3EBFF">
 <div style="padding: 24px 26px 26px; display: flex; flex-direction: column; gap: 10px; flex: 1">
 <span class="meta">Strategy</span>
-<span class="t">Why Your ‘Fast-Growth’ Business is Actually Fragile: The Hidden Data Fault Lines</span>
-<p class="x">Revenue is climbing and the team is expanding. But systems don’t talk to each other, reports don’t match and no one really trusts the numbers.</p>
-<span class="d">23 September 2025 · 5 min read</span>
+<span class="t">From Silo to Symphony: How Breaking Down Internal Barriers Doubles Data Impact</span>
+<p class="x">Most organisations say they want to be data driven, but many never reach it. The biggest barrier is not technology. It is the walls inside the business.</p>
+<span class="d">14 October 2025 · 4 min read</span>
 </div>
 </a>
-<a class="card" href="/blog/from-gut-feel-to-data-driven-5-signs-it-s-time-to-change-your-decision-making-model/">
-<div aria-hidden="true" style="height: 200px; background: #282B47; display: flex; align-items: center; justify-content: center; padding: 16px; overflow: hidden"><svg viewBox="0 0 360 200" style="width: 100%; max-width: 440px; height: auto; display: block; overflow: visible"><path d="M60 100 H150" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round"></path><path d="M150 100 C 190 100, 200 50, 250 50 H300" fill="none" stroke="#8FB3FF" stroke-width="3" stroke-linecap="round"></path><path d="M150 100 C 190 100, 200 150, 250 150 H300" fill="none" stroke="rgba(255,255,255,.28)" stroke-width="3" stroke-linecap="round" stroke-dasharray="4 8"></path><circle cx="150" cy="100" r="9" fill="#FFFFFF"></circle><circle cx="300" cy="50" r="9" fill="#8FB3FF"></circle><circle cx="300" cy="150" r="9" fill="none" stroke="rgba(255,255,255,.28)" stroke-width="2"></circle><circle cx="70" cy="60" r="4" fill="rgba(255,255,255,.28)"></circle><circle cx="96" cy="140" r="4" fill="rgba(255,255,255,.28)"></circle><circle cx="118" cy="74" r="4" fill="rgba(255,255,255,.28)"></circle><circle cx="84" cy="118" r="4" fill="rgba(255,255,255,.28)"></circle></svg></div>
+<a class="card" href="/blog/from-gut-feel-to-data-driven-5-signs-it-s-time-to-change-your-decision-making-model/" data-kind="article">
+<img src="/assets/blog/covers/from-gut-feel-to-data-driven-5-signs-it-s-time-to-change-your-decision-making-model.webp" alt="" width="454" height="341" loading="lazy" style="display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; background: #E3EBFF">
 <div style="padding: 24px 26px 26px; display: flex; flex-direction: column; gap: 10px; flex: 1">
 <span class="meta">Leadership</span>
 <span class="t">From Gut Feel to Data-Driven: 5 Signs It’s Time to Change Your Decision-Making Model</span>
@@ -130,8 +129,44 @@ a{color:inherit}a:hover{opacity:.85}
 <span class="d">23 September 2025 · 4 min read</span>
 </div>
 </a>
-<a class="card" href="/blog/why-is-my-reporting-always-out-of-date/">
-<div aria-hidden="true" style="height: 200px; background: #2457E6; display: flex; align-items: center; justify-content: center; padding: 16px; overflow: hidden"><svg viewBox="0 0 360 200" style="width: 100%; max-width: 440px; height: auto; display: block; overflow: visible"><rect x="86" y="44" width="188" height="116" rx="14" fill="rgba(255,255,255,.12)" stroke="rgba(255,255,255,.35)"></rect><rect x="106" y="112" width="14" height="28" rx="4" fill="rgba(255,255,255,.28)"></rect><rect x="130" y="100" width="14" height="40" rx="4" fill="rgba(255,255,255,.28)"></rect><rect x="154" y="106" width="14" height="34" rx="4" fill="rgba(255,255,255,.28)"></rect><rect x="178" y="88" width="14" height="52" rx="4" fill="rgba(255,255,255,.28)"></rect><rect x="202" y="78" width="14" height="62" rx="4" fill="rgba(255,255,255,.28)"></rect><rect x="106" y="60" width="64" height="7" rx="3.5" fill="rgba(255,255,255,.28)"></rect><circle cx="252" cy="58" r="30" fill="#FFFFFF"></circle><path d="M252 42 V58 L263 66" fill="none" stroke="#2457E6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"></path></svg></div>
+<a class="card" href="/blog/why-your-fast-growth-business-is-actually-fragile-the-hidden-data-fault-lines/" data-kind="article">
+<img src="/assets/blog/covers/why-your-fast-growth-business-is-actually-fragile-the-hidden-data-fault-lines.webp" alt="" width="454" height="341" loading="lazy" style="display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; background: #E3EBFF">
+<div style="padding: 24px 26px 26px; display: flex; flex-direction: column; gap: 10px; flex: 1">
+<span class="meta">Strategy</span>
+<span class="t">Why Your ‘Fast-Growth’ Business is Actually Fragile: The Hidden Data Fault Lines</span>
+<p class="x">Revenue is climbing and the team is expanding. But systems don’t talk to each other, reports don’t match and no one really trusts the numbers.</p>
+<span class="d">23 September 2025 · 5 min read</span>
+</div>
+</a>
+<a class="card" href="/blog/how-data-as-a-service-and-automated-dashboards-will-transform-financial-advice-in-australia/" data-kind="article">
+<img src="/assets/blog/covers/how-data-as-a-service-and-automated-dashboards-will-transform-financial-advice-in-australia.webp" alt="" width="454" height="341" loading="lazy" style="display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; background: #E3EBFF">
+<div style="padding: 24px 26px 26px; display: flex; flex-direction: column; gap: 10px; flex: 1">
+<span class="meta">Data-as-a-Service</span>
+<span class="t">How Data as a Service and Automated Dashboards Will Transform Financial Advice in Australia</span>
+<p class="x">Financial advice in Australia is at a crossroads. Compliance requirements continue to grow, client expectations are higher than ever, and technology is…</p>
+<span class="d">28 August 2025 · 6 min read</span>
+</div>
+</a>
+<a class="card" href="/blog/why-clean-data-is-the-hidden-driver-of-sme-success/" data-kind="article">
+<img src="/assets/blog/covers/why-clean-data-is-the-hidden-driver-of-sme-success.webp" alt="" width="454" height="341" loading="lazy" style="display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; background: #E3EBFF">
+<div style="padding: 24px 26px 26px; display: flex; flex-direction: column; gap: 10px; flex: 1">
+<span class="meta">Data Quality</span>
+<span class="t">Why Clean Data is the Hidden Driver of SME Success</span>
+<p class="x">Most small and medium businesses in Australia are held back by a problem they cannot see. It is not lack of clients or even lack of funding. It is bad data.</p>
+<span class="d">28 August 2025 · 5 min read</span>
+</div>
+</a>
+<a class="card" href="/blog/automate-to-elevate-how-smes-can-unlock-efficiency-with-data-driven-process-automation/" data-kind="article">
+<img src="/assets/blog/covers/automate-to-elevate-how-smes-can-unlock-efficiency-with-data-driven-process-automation.webp" alt="" width="454" height="341" loading="lazy" style="display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; background: #E3EBFF">
+<div style="padding: 24px 26px 26px; display: flex; flex-direction: column; gap: 10px; flex: 1">
+<span class="meta">Automation</span>
+<span class="t">Automate to Elevate: How SMEs Can Unlock Efficiency with Data-Driven Process Automation</span>
+<p class="x">Small and medium-sized enterprises (SMEs) and mid-market companies are under more pressure than ever. Rising costs, increased competition, tighter margins. The…</p>
+<span class="d">19 August 2025 · 4 min read</span>
+</div>
+</a>
+<a class="card" href="/blog/why-is-my-reporting-always-out-of-date/" data-kind="article">
+<img src="/assets/blog/covers/why-is-my-reporting-always-out-of-date.webp" alt="" width="454" height="341" loading="lazy" style="display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; background: #E3EBFF">
 <div style="padding: 24px 26px 26px; display: flex; flex-direction: column; gap: 10px; flex: 1">
 <span class="meta">Dashboards</span>
 <span class="t">Why Is My Reporting Always Out of Date?</span>
@@ -139,8 +174,17 @@ a{color:inherit}a:hover{opacity:.85}
 <span class="d">5 August 2025 · 3 min read</span>
 </div>
 </a>
-<a class="card" href="/blog/why-your-erp-really-needs-a-crm-integration/">
-<div aria-hidden="true" style="height: 200px; background: #E3EBFF; display: flex; align-items: center; justify-content: center; padding: 16px; overflow: hidden"><svg viewBox="0 0 360 200" style="width: 100%; max-width: 440px; height: auto; display: block; overflow: visible"><rect x="58" y="62" width="96" height="76" rx="14" fill="#FFFFFF" stroke="#CBD3E0"></rect><rect x="206" y="62" width="96" height="76" rx="14" fill="#FFFFFF" stroke="#CBD3E0"></rect><text x="106" y="106" text-anchor="middle" font-size="18" font-weight="700" fill="#0E1726" style="font-family: Manrope, sans-serif">ERP</text><text x="254" y="106" text-anchor="middle" font-size="18" font-weight="700" fill="#0E1726" style="font-family: Manrope, sans-serif">CRM</text><path d="M160 90 H200" stroke="#2457E6" stroke-width="3" stroke-linecap="round"></path><path d="M192 82 l8 8 l-8 8" fill="none" stroke="#2457E6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"></path><path d="M200 112 H160" stroke="#2457E6" stroke-width="3" stroke-linecap="round"></path><path d="M168 104 l-8 8 l8 8" fill="none" stroke="#2457E6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"></path></svg></div>
+<a class="card" href="/blog/why-financial-advisors-in-australia-must-uplift-their-data-and-analytics-capabilities/" data-kind="article">
+<img src="/assets/blog/covers/why-financial-advisors-in-australia-must-uplift-their-data-and-analytics-capabilities.webp" alt="" width="454" height="341" loading="lazy" style="display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; background: #E3EBFF">
+<div style="padding: 24px 26px 26px; display: flex; flex-direction: column; gap: 10px; flex: 1">
+<span class="meta">Data Strategy</span>
+<span class="t">Why Financial Advisors in Australia Must Uplift Their Data and Analytics Capabilities</span>
+<p class="x">Are you still relying on instincts and gut feel to guide your clients’ wealth? Meanwhile your competition is harnessing data analytics as a secret weapon. The…</p>
+<span class="d">30 July 2025 · 7 min read</span>
+</div>
+</a>
+<a class="card" href="/blog/why-your-erp-really-needs-a-crm-integration/" data-kind="article">
+<img src="/assets/blog/covers/why-your-erp-really-needs-a-crm-integration.webp" alt="" width="454" height="341" loading="lazy" style="display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; background: #E3EBFF">
 <div style="padding: 24px 26px 26px; display: flex; flex-direction: column; gap: 10px; flex: 1">
 <span class="meta">Integration</span>
 <span class="t">Why Your ERP Really Needs a CRM Integration</span>
@@ -148,17 +192,44 @@ a{color:inherit}a:hover{opacity:.85}
 <span class="d">29 July 2025 · 4 min read</span>
 </div>
 </a>
-<a class="card" href="/blog/the-brutal-truth-about-data-migration-why-most-projects-fail-and-how-to-get-it-right/">
-<div aria-hidden="true" style="height: 200px; background: #282B47; display: flex; align-items: center; justify-content: center; padding: 16px; overflow: hidden"><svg viewBox="0 0 360 200" style="width: 100%; max-width: 440px; height: auto; display: block; overflow: visible"><ellipse cx="84" cy="66" rx="34" ry="11" fill="rgba(255,255,255,.12)" stroke="rgba(255,255,255,.35)" stroke-width="2"></ellipse><path d="M50 66 V134 A34 11 0 0 0 118 134 V66" fill="rgba(255,255,255,.12)" stroke="rgba(255,255,255,.35)" stroke-width="2"></path><path d="M50 100 A34 11 0 0 0 118 100" fill="none" stroke="rgba(255,255,255,.35)" stroke-width="2"></path><ellipse cx="276" cy="66" rx="34" ry="11" fill="rgba(255,255,255,.12)" stroke="#8FB3FF" stroke-width="2"></ellipse><path d="M242 66 V134 A34 11 0 0 0 310 134 V66" fill="rgba(255,255,255,.12)" stroke="#8FB3FF" stroke-width="2"></path><path d="M242 100 A34 11 0 0 0 310 100" fill="none" stroke="#8FB3FF" stroke-width="2"></path><rect x="140" y="94" width="16" height="16" rx="4" fill="rgba(255,255,255,.28)"></rect><rect x="168" y="84" width="16" height="16" rx="4" fill="rgba(255,255,255,.28)"></rect><rect x="196" y="94" width="16" height="16" rx="4" fill="#8FB3FF"></rect><rect x="224" y="84" width="16" height="16" rx="4" fill="#8FB3FF"></rect></svg></div>
+<a class="card" href="/blog/why-mid-sized-businesses-in-melbourne-are-losing-the-data-game-and-how-to-win-it/" data-kind="article">
+<img src="/assets/blog/covers/why-mid-sized-businesses-in-melbourne-are-losing-the-data-game-and-how-to-win-it.webp" alt="" width="454" height="341" loading="lazy" style="display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; background: #E3EBFF">
 <div style="padding: 24px 26px 26px; display: flex; flex-direction: column; gap: 10px; flex: 1">
-<span class="meta">Data Migration</span>
-<span class="t">The Brutal Truth About Data Migration: Why Most Projects Fail and How to Get It Right</span>
-<p class="x">Data migration sounds simple: move data from one system to another. It rarely is. Here’s where migrations go wrong, and the seven steps to get it right.</p>
-<span class="d">4 July 2025 · 3 min read</span>
+<span class="meta">Data Strategy</span>
+<span class="t">Why Mid-Sized Businesses in Melbourne Are Losing the Data Game, And How to Win It</span>
+<p class="x">Let’s start with a blunt truth: most mid-sized businesses in Melbourne are sitting on mountains of valuable data, but have no clue what to do with it. They’re…</p>
+<span class="d">24 July 2025 · 5 min read</span>
 </div>
 </a>
-<a class="card" href="/blog/your-business-is-flying-blind-without-a-data-and-architecture-audit/">
-<div aria-hidden="true" style="height: 200px; background: #2457E6; display: flex; align-items: center; justify-content: center; padding: 16px; overflow: hidden"><svg viewBox="0 0 360 200" style="width: 100%; max-width: 440px; height: auto; display: block; overflow: visible"><rect x="70" y="48" width="24" height="16" rx="4" fill="rgba(255,255,255,.28)"></rect><rect x="102" y="48" width="24" height="16" rx="4" fill="rgba(255,255,255,.28)"></rect><rect x="134" y="48" width="24" height="16" rx="4" fill="rgba(255,255,255,.28)"></rect><rect x="166" y="48" width="24" height="16" rx="4" fill="rgba(255,255,255,.28)"></rect><rect x="198" y="48" width="24" height="16" rx="4" fill="rgba(255,255,255,.28)"></rect><rect x="230" y="48" width="24" height="16" rx="4" fill="rgba(255,255,255,.28)"></rect><rect x="70" y="76" width="24" height="16" rx="4" fill="rgba(255,255,255,.28)"></rect><rect x="102" y="76" width="24" height="16" rx="4" fill="rgba(255,255,255,.28)"></rect><rect x="134" y="76" width="24" height="16" rx="4" fill="rgba(255,255,255,.28)"></rect><rect x="166" y="76" width="24" height="16" rx="4" fill="#F07167"></rect><rect x="198" y="76" width="24" height="16" rx="4" fill="rgba(255,255,255,.28)"></rect><rect x="230" y="76" width="24" height="16" rx="4" fill="rgba(255,255,255,.28)"></rect><rect x="70" y="104" width="24" height="16" rx="4" fill="rgba(255,255,255,.28)"></rect><rect x="102" y="104" width="24" height="16" rx="4" fill="#F07167"></rect><rect x="134" y="104" width="24" height="16" rx="4" fill="rgba(255,255,255,.28)"></rect><rect x="166" y="104" width="24" height="16" rx="4" fill="rgba(255,255,255,.28)"></rect><rect x="198" y="104" width="24" height="16" rx="4" fill="rgba(255,255,255,.28)"></rect><rect x="230" y="104" width="24" height="16" rx="4" fill="rgba(255,255,255,.28)"></rect><rect x="70" y="132" width="24" height="16" rx="4" fill="rgba(255,255,255,.28)"></rect><rect x="102" y="132" width="24" height="16" rx="4" fill="rgba(255,255,255,.28)"></rect><rect x="134" y="132" width="24" height="16" rx="4" fill="rgba(255,255,255,.28)"></rect><rect x="166" y="132" width="24" height="16" rx="4" fill="rgba(255,255,255,.28)"></rect><rect x="198" y="132" width="24" height="16" rx="4" fill="rgba(255,255,255,.28)"></rect><rect x="230" y="132" width="24" height="16" rx="4" fill="rgba(255,255,255,.28)"></rect><circle cx="236" cy="104" r="40" fill="none" stroke="#FFFFFF" stroke-width="5"></circle><path d="M265 133 L298 166" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round"></path></svg></div>
+<a class="card" href="/blog/how-data-as-a-service-daas-helps-manufacturers-scale-smarter-by-unlocking-existing-systems/" data-kind="article">
+<img src="/assets/blog/covers/how-data-as-a-service-daas-helps-manufacturers-scale-smarter-by-unlocking-existing-systems.webp" alt="" width="454" height="341" loading="lazy" style="display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; background: #E3EBFF">
+<div style="padding: 24px 26px 26px; display: flex; flex-direction: column; gap: 10px; flex: 1">
+<span class="meta">Data-as-a-Service</span>
+<span class="t">How Data‑as‑a‑Service (DaaS) Helps Manufacturers Scale Smarter by Unlocking Existing Systems</span>
+<p class="x">Data‑as‑a‑Service (DaaS) brings data from across systems like ERP, MES, CRM and spreadsheets into a managed, accessible platform for flexible reporting and…</p>
+<span class="d">15 July 2025 · 3 min read</span>
+</div>
+</a>
+<a class="card" href="/blog/how-manufacturing-companies-can-use-data-to-reduce-costs-improve-efficiency-and-drive-smarter-decis/" data-kind="article">
+<img src="/assets/blog/covers/how-manufacturing-companies-can-use-data-to-reduce-costs-improve-efficiency-and-drive-smarter-decis.webp" alt="" width="454" height="341" loading="lazy" style="display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; background: #E3EBFF">
+<div style="padding: 24px 26px 26px; display: flex; flex-direction: column; gap: 10px; flex: 1">
+<span class="meta">Data Strategy</span>
+<span class="t">How Manufacturing Companies Can Use Data to Reduce Costs, Improve Efficiency and Drive Smarter Decisions</span>
+<p class="x">If you run a mid-sized manufacturing business, chances are your ERP, MES or CRM holds a goldmine of data that’s underused. The issue isn’t about needing more…</p>
+<span class="d">15 July 2025 · 3 min read</span>
+</div>
+</a>
+<a class="card" href="/blog/manufacturing-analytics-without-the-hype-using-what-you-have-to-gain-a-competitive-edge/" data-kind="article">
+<img src="/assets/blog/covers/manufacturing-analytics-without-the-hype-using-what-you-have-to-gain-a-competitive-edge.webp" alt="" width="454" height="341" loading="lazy" style="display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; background: #E3EBFF">
+<div style="padding: 24px 26px 26px; display: flex; flex-direction: column; gap: 10px; flex: 1">
+<span class="meta">Data Strategy</span>
+<span class="t">Manufacturing Analytics Without the Hype: Using What You Have to Gain a Competitive Edge</span>
+<p class="x">If you run a mid-sized manufacturing business, chances are you’ve already invested a lot into your systems. ERP. MES. CRM. SCADA. Maybe even a warehouse…</p>
+<span class="d">15 July 2025 · 5 min read</span>
+</div>
+</a>
+<a class="card" href="/blog/your-business-is-flying-blind-without-a-data-and-architecture-audit/" data-kind="article">
+<img src="/assets/blog/covers/your-business-is-flying-blind-without-a-data-and-architecture-audit.webp" alt="" width="454" height="341" loading="lazy" style="display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; background: #E3EBFF">
 <div style="padding: 24px 26px 26px; display: flex; flex-direction: column; gap: 10px; flex: 1">
 <span class="meta">Data Strategy</span>
 <span class="t">Your Business Is Flying Blind Without a Data and Architecture Audit</span>
@@ -166,9 +237,727 @@ a{color:inherit}a:hover{opacity:.85}
 <span class="d">8 July 2025 · 4 min read</span>
 </div>
 </a>
+<a class="card" href="/blog/the-brutal-truth-about-data-migration-why-most-projects-fail-and-how-to-get-it-right/" data-kind="article">
+<img src="/assets/blog/covers/the-brutal-truth-about-data-migration-why-most-projects-fail-and-how-to-get-it-right.webp" alt="" width="454" height="341" loading="lazy" style="display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; background: #E3EBFF">
+<div style="padding: 24px 26px 26px; display: flex; flex-direction: column; gap: 10px; flex: 1">
+<span class="meta">Data Migration</span>
+<span class="t">The Brutal Truth About Data Migration: Why Most Projects Fail and How to Get It Right</span>
+<p class="x">Data migration sounds simple: move data from one system to another. It rarely is. Here’s where migrations go wrong, and the seven steps to get it right.</p>
+<span class="d">4 July 2025 · 3 min read</span>
 </div>
+</a>
+<a class="card" href="/blog/end-to-end-data-visibility-what-it-really-means-for-your-sme-and-why-you-should-care/" data-kind="article">
+<img src="/assets/blog/covers/end-to-end-data-visibility-what-it-really-means-for-your-sme-and-why-you-should-care.webp" alt="" width="454" height="341" loading="lazy" style="display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; background: #E3EBFF">
+<div style="padding: 24px 26px 26px; display: flex; flex-direction: column; gap: 10px; flex: 1">
+<span class="meta">Data Strategy</span>
+<span class="t">End-to-End Data Visibility: What It Really Means for Your SME and Why You Should Care</span>
+<p class="x">If you're an SME business owner, you've likely heard the term "end-to-end data visibility" thrown around. Sounds nice, right? Maybe a bit like a buzzword. But…</p>
+<span class="d">30 June 2025 · 4 min read</span>
+</div>
+</a>
+<a class="card" href="/blog/data-management-solutions-for-smes-why-your-business-is-losing-control-and-how-to-fix-it/" data-kind="article">
+<img src="/assets/blog/covers/data-management-solutions-for-smes-why-your-business-is-losing-control-and-how-to-fix-it.webp" alt="" width="454" height="341" loading="lazy" style="display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; background: #E3EBFF">
+<div style="padding: 24px 26px 26px; display: flex; flex-direction: column; gap: 10px; flex: 1">
+<span class="meta">Data Quality</span>
+<span class="t">Data Management Solutions for SMEs: Why Your Business is Losing Control and How to Fix It</span>
+<p class="x">If you run a small or medium-sized business (SME), you already know this truth: the data is there. Every transaction, every email, every spreadsheet, every…</p>
+<span class="d">26 June 2025 · 3 min read</span>
+</div>
+</a>
+<a class="card" href="/blog/fixing-data-chaos-in-australian-mid-market-businesses-with-ai-and-data-strategy/" data-kind="article">
+<img src="/assets/blog/covers/fixing-data-chaos-in-australian-mid-market-businesses-with-ai-and-data-strategy.webp" alt="" width="454" height="341" loading="lazy" style="display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; background: #E3EBFF">
+<div style="padding: 24px 26px 26px; display: flex; flex-direction: column; gap: 10px; flex: 1">
+<span class="meta">AI</span>
+<span class="t">Fixing Data Chaos in Australian Mid-Market Businesses with AI and Data Strategy</span>
+<p class="x">Let’s not sugar-coat it. Data should be your biggest asset. But for most mid-sized Australian businesses, it’s a constant pain in the arse.</p>
+<span class="d">26 June 2025 · 3 min read</span>
+</div>
+</a>
+<a class="card" href="/blog/stop-drowning-in-data-how-ai-can-help-clean-up-your-messy-systems/" data-kind="article">
+<img src="/assets/blog/covers/stop-drowning-in-data-how-ai-can-help-clean-up-your-messy-systems.webp" alt="" width="454" height="341" loading="lazy" style="display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; background: #E3EBFF">
+<div style="padding: 24px 26px 26px; display: flex; flex-direction: column; gap: 10px; flex: 1">
+<span class="meta">AI</span>
+<span class="t">Stop Drowning in Data: How AI Can Help Clean Up Your Messy Systems</span>
+<p class="x">Spreadsheets everywhere. Systems that don’t talk to each other. Teams running manual reports that no one trusts. If this sounds familiar, you’re not alone…</p>
+<span class="d">26 June 2025 · 3 min read</span>
+</div>
+</a>
+<a class="card" href="/blog/why-mid-market-leaders-are-choosing-thoughtspot-over-power-bi-tableau-and-looker/" data-kind="article">
+<img src="/assets/blog/covers/why-mid-market-leaders-are-choosing-thoughtspot-over-power-bi-tableau-and-looker.webp" alt="" width="454" height="341" loading="lazy" style="display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; background: #E3EBFF">
+<div style="padding: 24px 26px 26px; display: flex; flex-direction: column; gap: 10px; flex: 1">
+<span class="meta">Dashboards</span>
+<span class="t">Why Mid-Market Leaders Are Choosing ThoughtSpot Over Power BI, Tableau, and Looker</span>
+<p class="x">In today's data-driven landscape, mid-market businesses face a critical decision: selecting a business intelligence (BI) tool that not only meets current needs…</p>
+<span class="d">26 June 2025 · 2 min read</span>
+</div>
+</a>
+<a class="card" href="/blog/data-as-a-service-and-fractional-data-and-analytics-explained-what-it-means-for-non-tech-businesses/" data-kind="article">
+<img src="/assets/blog/covers/data-as-a-service-and-fractional-data-and-analytics-explained-what-it-means-for-non-tech-businesses.webp" alt="" width="454" height="341" loading="lazy" style="display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; background: #E3EBFF">
+<div style="padding: 24px 26px 26px; display: flex; flex-direction: column; gap: 10px; flex: 1">
+<span class="meta">Data-as-a-Service</span>
+<span class="t">Data-as-a-Service and Fractional Data and Analytics Explained: What It Means for Non-Tech Businesses</span>
+<p class="x">Are you a non-tech business still relying on gut instinct, outdated spreadsheets, or struggling with siloed data that never quite gives you a clear picture?…</p>
+<span class="d">24 June 2025 · 3 min read</span>
+</div>
+</a>
+<a class="card" href="/blog/how-to-use-ai-for-forecasting-without-overcomplicating-everything/" data-kind="article">
+<img src="/assets/blog/covers/how-to-use-ai-for-forecasting-without-overcomplicating-everything.webp" alt="" width="454" height="341" loading="lazy" style="display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; background: #E3EBFF">
+<div style="padding: 24px 26px 26px; display: flex; flex-direction: column; gap: 10px; flex: 1">
+<span class="meta">AI</span>
+<span class="t">How to Use AI for Forecasting Without Overcomplicating Everything</span>
+<p class="x">If you're running a small business, complicated AI forecasting models probably seem like overkill. You don't have the time or resources to wrestle with…</p>
+<span class="d">24 June 2025 · 2 min read</span>
+</div>
+</a>
+<a class="card" href="/blog/the-real-benefits-of-data-warehousing-for-retail-businesses/" data-kind="article">
+<img src="/assets/blog/covers/the-real-benefits-of-data-warehousing-for-retail-businesses.webp" alt="" width="454" height="341" loading="lazy" style="display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; background: #E3EBFF">
+<div style="padding: 24px 26px 26px; display: flex; flex-direction: column; gap: 10px; flex: 1">
+<span class="meta">Data Warehouse</span>
+<span class="t">The Real Benefits of Data Warehousing for Retail Businesses</span>
+<p class="x">Are you still wrestling with spreadsheets and siloed reports? Retailers who treat data as a by product leave real value on the table. A modern data warehouse…</p>
+<span class="d">24 June 2025 · 4 min read</span>
+</div>
+</a>
+<a class="card" href="/blog/data-analytics-support-in-melbourne-why-your-business-needs-it-now/" data-kind="article">
+<img src="/assets/blog/covers/data-analytics-support-in-melbourne-why-your-business-needs-it-now.webp" alt="" width="454" height="341" loading="lazy" style="display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; background: #E3EBFF">
+<div style="padding: 24px 26px 26px; display: flex; flex-direction: column; gap: 10px; flex: 1">
+<span class="meta">Data-as-a-Service</span>
+<span class="t">Data Analytics Support in Melbourne: Why Your Business Needs It Now</span>
+<p class="x">If your business is still guessing with gut feel or out of date spreadsheets you are falling behind. Data analytics support gives you the power to unlock…</p>
+<span class="d">18 June 2025 · 5 min read</span>
+</div>
+</a>
+<a class="card" href="/blog/why-australia-businesses-need-fractional-data-analysts-with-daas/" data-kind="article">
+<img src="/assets/blog/covers/why-australia-businesses-need-fractional-data-analysts-with-daas.webp" alt="" width="454" height="341" loading="lazy" style="display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; background: #E3EBFF">
+<div style="padding: 24px 26px 26px; display: flex; flex-direction: column; gap: 10px; flex: 1">
+<span class="meta">Data-as-a-Service</span>
+<span class="t">Why Australia Businesses Need Fractional Data Analysts with DaaS</span>
+<p class="x">In Australia’s fast paced market mid-size firms face the same data challenge as global enterprises. You need insights now but lack the budget to hire full time…</p>
+<span class="d">18 June 2025 · 5 min read</span>
+</div>
+</a>
+<a class="card" href="/blog/aws-vs-google-vs-microsoft-choosing-your-single-source-of-truth-data-warehouse/" data-kind="article">
+<img src="/assets/blog/covers/aws-vs-google-vs-microsoft-choosing-your-single-source-of-truth-data-warehouse.webp" alt="" width="454" height="341" loading="lazy" style="display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; background: #E3EBFF">
+<div style="padding: 24px 26px 26px; display: flex; flex-direction: column; gap: 10px; flex: 1">
+<span class="meta">Data Warehouse</span>
+<span class="t">AWS vs Google vs Microsoft: Choosing Your Single Source of Truth Data Warehouse</span>
+<p class="x">If your mid-market company is still guessing with spreadsheets and siloed dashboards you are missing out. Cloud data warehouse solutions have moved from…</p>
+<span class="d">17 June 2025 · 6 min read</span>
+</div>
+</a>
+<a class="card" href="/blog/cleaning-up-your-crm-why-it-s-the-first-step-in-any-data-project/" data-kind="article">
+<img src="/assets/blog/covers/cleaning-up-your-crm-why-it-s-the-first-step-in-any-data-project.webp" alt="" width="454" height="341" loading="lazy" style="display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; background: #E3EBFF">
+<div style="padding: 24px 26px 26px; display: flex; flex-direction: column; gap: 10px; flex: 1">
+<span class="meta">Data Quality</span>
+<span class="t">Cleaning Up Your CRM: Why It’s the First Step in Any Data Project</span>
+<p class="x">If your sales and marketing teams base decisions on gut feel or outdated spreadsheets you risk missing growth signals hiding in your CRM. Dirty CRM data fuels…</p>
+<span class="d">17 June 2025 · 5 min read</span>
+</div>
+</a>
+<a class="card" href="/blog/how-small-businesses-can-leverage-ai-to-drive-smarter-automation/" data-kind="article">
+<img src="/assets/blog/covers/how-small-businesses-can-leverage-ai-to-drive-smarter-automation.webp" alt="" width="454" height="341" loading="lazy" style="display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; background: #E3EBFF">
+<div style="padding: 24px 26px 26px; display: flex; flex-direction: column; gap: 10px; flex: 1">
+<span class="meta">AI</span>
+<span class="t">How SMEs Can Leverage AI to Drive Smarter Automation</span>
+<p class="x">Many small businesses still think of artificial intelligence (AI) as something reserved for big corporate types with budgets to match. But that’s no longer the…</p>
+<span class="d">17 June 2025 · 2 min read</span>
+</div>
+</a>
+<a class="card" href="/blog/insourcing-vs-outsourcing-rethinking-the-data-team-for-smbs/" data-kind="article">
+<img src="/assets/blog/covers/insourcing-vs-outsourcing-rethinking-the-data-team-for-smbs.webp" alt="" width="454" height="341" loading="lazy" style="display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; background: #E3EBFF">
+<div style="padding: 24px 26px 26px; display: flex; flex-direction: column; gap: 10px; flex: 1">
+<span class="meta">Data-as-a-Service</span>
+<span class="t">Insourcing vs Outsourcing: Rethinking the Data Team for SMBs</span>
+<p class="x">For SMBs, building a data capability used to mean one thing. Hiring a full in-house team of data wizards that brought together varying skills from across the…</p>
+<span class="d">17 June 2025 · 3 min read</span>
+</div>
+</a>
+<a class="card" href="/blog/why-cleaning-up-your-data-is-critical-when-you-re-looking-to-sell-your-business/" data-kind="article">
+<img src="/assets/blog/covers/why-cleaning-up-your-data-is-critical-when-you-re-looking-to-sell-your-business.webp" alt="" width="454" height="341" loading="lazy" style="display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; background: #E3EBFF">
+<div style="padding: 24px 26px 26px; display: flex; flex-direction: column; gap: 10px; flex: 1">
+<span class="meta">Data Quality</span>
+<span class="t">Why Cleaning Up Your Data Is Critical When You’re Looking to Sell Your Business</span>
+<p class="x">If you think selling your business is all about the price tag you are wrong. Savvy buyers dig deep into your operations. They judge your company by the data…</p>
+<span class="d">17 June 2025 · 4 min read</span>
+</div>
+</a>
+<a class="card" href="/blog/why-hubspot-integration-is-critical-for-your-data-and-analytics-strategy/" data-kind="article">
+<img src="/assets/blog/covers/why-hubspot-integration-is-critical-for-your-data-and-analytics-strategy.webp" alt="" width="454" height="341" loading="lazy" style="display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; background: #E3EBFF">
+<div style="padding: 24px 26px 26px; display: flex; flex-direction: column; gap: 10px; flex: 1">
+<span class="meta">Integration</span>
+<span class="t">Why HubSpot Integration Is Critical for Your Data and Analytics Strategy</span>
+<p class="x">The value of a CRM like HubSpot goes far beyond email automation and sales pipelines. When it sits disconnected from your core data tools, you're stuck in a…</p>
+<span class="d">17 June 2025 · 2 min read</span>
+</div>
+</a>
+<a class="card" href="/blog/why-most-dashboard-projects-fail-and-how-to-fix-them/" data-kind="article">
+<img src="/assets/blog/covers/why-most-dashboard-projects-fail-and-how-to-fix-them.webp" alt="" width="454" height="341" loading="lazy" style="display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; background: #E3EBFF">
+<div style="padding: 24px 26px 26px; display: flex; flex-direction: column; gap: 10px; flex: 1">
+<span class="meta">Dashboards</span>
+<span class="t">Why Most Dashboard Projects Fail (and How to Fix Them)</span>
+<p class="x">If you think a slick dashboard is a win, think again. Dashboards often end up gathering dust because they answer the wrong questions, hide critical data and…</p>
+<span class="d">17 June 2025 · 4 min read</span>
+</div>
+</a>
+<a class="card" href="/blog/why-every-mid-market-business-needs-better-shopify-integrations-for-smarter-decisions/" data-kind="article">
+<img src="/assets/blog/covers/why-every-mid-market-business-needs-better-shopify-integrations-for-smarter-decisions.webp" alt="" width="454" height="341" loading="lazy" style="display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; background: #E3EBFF">
+<div style="padding: 24px 26px 26px; display: flex; flex-direction: column; gap: 10px; flex: 1">
+<span class="meta">Integration</span>
+<span class="t">Why Every Mid-Market Business Needs Better Shopify Integrations for Smarter Decisions</span>
+<p class="x">Most mid-sized businesses using Shopify are missing the full value of their data. Shopify is powerful, but when it sits in a silo, disconnected from the rest…</p>
+<span class="d">12 June 2025 · 4 min read</span>
+</div>
+</a>
+<a class="card" href="/blog/business-valuations-and-data-why-clean-data-will-multiply-your-exit-value/" data-kind="article">
+<img src="/assets/blog/covers/business-valuations-and-data-why-clean-data-will-multiply-your-exit-value.webp" alt="" width="454" height="341" loading="lazy" style="display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; background: #E3EBFF">
+<div style="padding: 24px 26px 26px; display: flex; flex-direction: column; gap: 10px; flex: 1">
+<span class="meta">Data Quality</span>
+<span class="t">Business Valuations and Data: Why Clean Data Will Multiply Your Exit Value</span>
+<p class="x">If you’re thinking about selling your business in the next two to five years, you’re probably focused on profit, growth, and reducing operational risk. But…</p>
+<span class="d">10 June 2025 · 4 min read</span>
+</div>
+</a>
+<a class="card" href="/blog/commercialising-your-data-why-sitting-on-valuable-information-is-costing-you-more-than-you-think/" data-kind="article">
+<img src="/assets/blog/covers/commercialising-your-data-why-sitting-on-valuable-information-is-costing-you-more-than-you-think.webp" alt="" width="454" height="341" loading="lazy" style="display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; background: #E3EBFF">
+<div style="padding: 24px 26px 26px; display: flex; flex-direction: column; gap: 10px; flex: 1">
+<span class="meta">Data Strategy</span>
+<span class="t">Commercialising Your Data: Why Sitting on Valuable Information Is Costing You More Than You Think</span>
+<p class="x">Every business is sitting on data. But very few are using it to make money.</p>
+<span class="d">10 June 2025 · 5 min read</span>
+</div>
+</a>
+<a class="card" href="/blog/data-as-a-service-explained-what-it-means-for-non-tech-businesses/" data-kind="article">
+<img src="/assets/blog/covers/data-as-a-service-explained-what-it-means-for-non-tech-businesses.webp" alt="" width="454" height="341" loading="lazy" style="display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; background: #E3EBFF">
+<div style="padding: 24px 26px 26px; display: flex; flex-direction: column; gap: 10px; flex: 1">
+<span class="meta">Data-as-a-Service</span>
+<span class="t">Data-as-a-Service Explained: What It Means for Non-Tech Businesses</span>
+<p class="x">If you're running a business that doesn't specialise in software or IT, the term Data-as-a-Service (DaaS) might sound like yet another tech buzzword. But it’s…</p>
+<span class="d">10 June 2025 · 4 min read</span>
+</div>
+</a>
+<a class="card" href="/blog/data-governance-is-not-just-for-the-big-end-of-town-why-mid-market-businesses-can-no-longer-ignore/" data-kind="article">
+<img src="/assets/blog/covers/data-governance-is-not-just-for-the-big-end-of-town-why-mid-market-businesses-can-no-longer-ignore.webp" alt="" width="454" height="341" loading="lazy" style="display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; background: #E3EBFF">
+<div style="padding: 24px 26px 26px; display: flex; flex-direction: column; gap: 10px; flex: 1">
+<span class="meta">Data Governance</span>
+<span class="t">Data Governance Is Not Just for the Big End of Town: Why Mid-Market Businesses Can No Longer Ignore It</span>
+<p class="x">For a long time, data governance was seen as something for the big players. Banks. Governments. Insurance firms. The kind of organisations with full compliance…</p>
+<span class="d">10 June 2025 · 5 min read</span>
+</div>
+</a>
+<a class="card" href="/blog/how-data-is-reshaping-supply-chain-strategy-in-australia/" data-kind="article">
+<img src="/assets/blog/covers/how-data-is-reshaping-supply-chain-strategy-in-australia.webp" alt="" width="200" height="200" loading="lazy" style="display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; background: #E3EBFF">
+<div style="padding: 24px 26px 26px; display: flex; flex-direction: column; gap: 10px; flex: 1">
+<span class="meta">Data Strategy</span>
+<span class="t">How Data Is Reshaping Supply Chain Strategy in Australia</span>
+<p class="x">In the past few years, the importance of resilient, data-driven supply chains has shifted from a competitive advantage to a business imperative. The…</p>
+<span class="d">10 June 2025 · 4 min read</span>
+</div>
+</a>
+<a class="card" href="/blog/scoro-is-not-the-destination-it-s-the-beginning/" data-kind="article">
+<img src="/assets/blog/covers/scoro-is-not-the-destination-it-s-the-beginning.webp" alt="" width="454" height="341" loading="lazy" style="display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; background: #E3EBFF">
+<div style="padding: 24px 26px 26px; display: flex; flex-direction: column; gap: 10px; flex: 1">
+<span class="meta">Integration</span>
+<span class="t">Scoro Data Integration for Analytics: Why Connecting Your Systems Is the Real Opportunity</span>
+<p class="x">Scoro is a great platform. It helps businesses get a grip on projects, time, sales, and finances all in one place. But if you're stopping there, you're missing…</p>
+<span class="d">10 June 2025 · 4 min read</span>
+</div>
+</a>
+<a class="card" href="/blog/issue-5-june-2025-newsletter/" data-kind="news">
+<img src="/assets/blog/covers/issue-5-june-2025-newsletter.webp" alt="" width="454" height="341" loading="lazy" style="display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; background: #E3EBFF">
+<div style="padding: 24px 26px 26px; display: flex; flex-direction: column; gap: 10px; flex: 1">
+<span class="meta">Newsletter</span>
+<span class="t">Issue #5: June 2025 Newsletter</span>
+<p class="x">Welcome to the fifth edition of the Pentify Insights newsletter. It has been a strong quarter.</p>
+<span class="d">5 June 2025 · 2 min read</span>
+</div>
+</a>
+<a class="card" href="/blog/connecting-shopify-and-xero-the-integration-that-could-save-your-business-hours-every-week/" data-kind="article">
+<img src="/assets/blog/covers/connecting-shopify-and-xero-the-integration-that-could-save-your-business-hours-every-week.webp" alt="" width="454" height="341" loading="lazy" style="display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; background: #E3EBFF">
+<div style="padding: 24px 26px 26px; display: flex; flex-direction: column; gap: 10px; flex: 1">
+<span class="meta">Integration</span>
+<span class="t">Connecting Shopify and Xero: The Integration That Could Save Your Business Hours Every Week</span>
+<p class="x">Running a business on Shopify is all about speed, scale and staying close to the customer. But managing the financial side? That’s where most business leaders…</p>
+<span class="d">4 June 2025 · 4 min read</span>
+</div>
+</a>
+<a class="card" href="/blog/revolutionising-business-intelligence-leveraging-copilot-for-power-bi/" data-kind="article">
+<img src="/assets/blog/covers/revolutionising-business-intelligence-leveraging-copilot-for-power-bi.webp" alt="" width="454" height="341" loading="lazy" style="display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; background: #E3EBFF">
+<div style="padding: 24px 26px 26px; display: flex; flex-direction: column; gap: 10px; flex: 1">
+<span class="meta">AI</span>
+<span class="t">Revolutionising Business Intelligence: Leveraging Copilot for Power BI</span>
+<p class="x">In today's data-driven business landscape, the ability to quickly interpret and act on data is crucial. Microsoft's Copilot for Power BI introduces a…</p>
+<span class="d">4 June 2025 · 2 min read</span>
+</div>
+</a>
+<a class="card" href="/blog/building-a-single-source-of-truth-with-the-microsoft-tech-stack-a-how-to-guide-for-data-driven-insi/" data-kind="article">
+<img src="/assets/blog/covers/building-a-single-source-of-truth-with-the-microsoft-tech-stack-a-how-to-guide-for-data-driven-insi.webp" alt="" width="454" height="341" loading="lazy" style="display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; background: #E3EBFF">
+<div style="padding: 24px 26px 26px; display: flex; flex-direction: column; gap: 10px; flex: 1">
+<span class="meta">Data Warehouse</span>
+<span class="t">Building a Single Source of Truth with the Microsoft Tech Stack: A How-To Guide for Data-Driven Insights</span>
+<p class="x">For businesses serious about using data to drive decisions, the concept of a single source of truth (SSOT) is more than a buzzword. It's the backbone of…</p>
+<span class="d">2 June 2025 · 4 min read</span>
+</div>
+</a>
+<a class="card" href="/blog/choosing-the-right-bi-tool-power-bi-vs-thoughtspot-vs-tableau/" data-kind="article">
+<img src="/assets/blog/covers/choosing-the-right-bi-tool-power-bi-vs-thoughtspot-vs-tableau.webp" alt="" width="454" height="341" loading="lazy" style="display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; background: #E3EBFF">
+<div style="padding: 24px 26px 26px; display: flex; flex-direction: column; gap: 10px; flex: 1">
+<span class="meta">Dashboards</span>
+<span class="t">Choosing the Right Data Analytics BI Tool: Power BI vs ThoughtSpot vs Tableau</span>
+<p class="x">When it comes to choosing the right business intelligence (BI) tool, the stakes are high. A BI platform is not just a reporting tool. It is the lens through…</p>
+<span class="d">2 June 2025 · 4 min read</span>
+</div>
+</a>
+<a class="card" href="/blog/data-analytics-that-matter-daily-metrics-mid-market-executives-can-t-ignore/" data-kind="article">
+<img src="/assets/blog/covers/data-analytics-that-matter-daily-metrics-mid-market-executives-can-t-ignore.webp" alt="" width="454" height="341" loading="lazy" style="display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; background: #E3EBFF">
+<div style="padding: 24px 26px 26px; display: flex; flex-direction: column; gap: 10px; flex: 1">
+<span class="meta">Dashboards</span>
+<span class="t">Data Analytics That Matter: Daily Metrics Mid-Market Executives Can’t Ignore</span>
+<p class="x">For mid-market executives, the difference between strategy and noise often comes down to one thing: knowing what to measure. You do not need more dashboards…</p>
+<span class="d">2 June 2025 · 4 min read</span>
+</div>
+</a>
+<a class="card" href="/blog/data-integration-best-practices-in-2025-what-your-business-needs-to-know/" data-kind="article">
+<img src="/assets/blog/covers/data-integration-best-practices-in-2025-what-your-business-needs-to-know.webp" alt="" width="454" height="341" loading="lazy" style="display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; background: #E3EBFF">
+<div style="padding: 24px 26px 26px; display: flex; flex-direction: column; gap: 10px; flex: 1">
+<span class="meta">Integration</span>
+<span class="t">Data Integration Best Practices in 2025: What Your Business Needs to Know</span>
+<p class="x">In 2025, the difference between companies that scale and those that stall often comes down to one critical capability: data integration. If your business is…</p>
+<span class="d">2 June 2025 · 5 min read</span>
+</div>
+</a>
+<a class="card" href="/blog/from-gut-feel-to-data-led-a-guide-to-smarter-ops/" data-kind="article">
+<img src="/assets/blog/covers/from-gut-feel-to-data-led-a-guide-to-smarter-ops.webp" alt="" width="454" height="341" loading="lazy" style="display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; background: #E3EBFF">
+<div style="padding: 24px 26px 26px; display: flex; flex-direction: column; gap: 10px; flex: 1">
+<span class="meta">Data Strategy</span>
+<span class="t">From Gut Feel to Data-Led: A Guide to Smarter Ops</span>
+<p class="x">In every boardroom, there's a familiar conversation happening. It's the moment where instinct meets uncertainty, where gut feel is questioned, and where…</p>
+<span class="d">2 June 2025 · 3 min read</span>
+</div>
+</a>
+<a class="card" href="/blog/how-to-build-a-data-strategy-that-doesn-t-sit-on-the-shelf-a-guide-for-property-and-construction/" data-kind="article">
+<img src="/assets/blog/covers/how-to-build-a-data-strategy-that-doesn-t-sit-on-the-shelf-a-guide-for-property-and-construction.webp" alt="" width="454" height="341" loading="lazy" style="display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; background: #E3EBFF">
+<div style="padding: 24px 26px 26px; display: flex; flex-direction: column; gap: 10px; flex: 1">
+<span class="meta">Data Strategy</span>
+<span class="t">How to Build a Data Strategy That Doesn’t Sit on the Shelf: A Guide for Property and Construction</span>
+<p class="x">Most property and construction businesses don’t have a data problem. They have a data action problem.</p>
+<span class="d">2 June 2025 · 4 min read</span>
+</div>
+</a>
+<a class="card" href="/blog/how-to-scale-without-breaking-data-and-analytics-tips-for-growing-businesses/" data-kind="article">
+<img src="/assets/blog/covers/how-to-scale-without-breaking-data-and-analytics-tips-for-growing-businesses.webp" alt="" width="1200" height="1800" loading="lazy" style="display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; background: #E3EBFF">
+<div style="padding: 24px 26px 26px; display: flex; flex-direction: column; gap: 10px; flex: 1">
+<span class="meta">Data Strategy</span>
+<span class="t">How to Scale Without Breaking: Data and Analytics Strategy Tips for Growing Businesses</span>
+<p class="x">Scaling a business in Australia is no longer just about hiring more people or selling more products. It is about making smarter decisions faster, using data to…</p>
+<span class="d">2 June 2025 · 3 min read</span>
+</div>
+</a>
+<a class="card" href="/blog/pentify-insights-your-data-and-analytics-partner-for-business-growth/" data-kind="article">
+<img src="/assets/blog/covers/pentify-insights-your-data-and-analytics-partner-for-business-growth.webp" alt="" width="1200" height="800" loading="lazy" style="display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; background: #E3EBFF">
+<div style="padding: 24px 26px 26px; display: flex; flex-direction: column; gap: 10px; flex: 1">
+<span class="meta">Data-as-a-Service</span>
+<span class="t">Pentify Insights: Your Data and Analytics Partner for Business Growth</span>
+<p class="x">In a business climate where agility, accuracy, and insight are the difference between leading and lagging, data has become a core strategic asset. But…</p>
+<span class="d">2 June 2025 · 4 min read</span>
+</div>
+</a>
+<a class="card" href="/blog/what-makes-a-good-data-strategy-for-manufacturing-companies/" data-kind="article">
+<img src="/assets/blog/covers/what-makes-a-good-data-strategy-for-manufacturing-companies.webp" alt="" width="454" height="341" loading="lazy" style="display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; background: #E3EBFF">
+<div style="padding: 24px 26px 26px; display: flex; flex-direction: column; gap: 10px; flex: 1">
+<span class="meta">Data Strategy</span>
+<span class="t">What Makes a Good Data Strategy for Manufacturing Companies</span>
+<p class="x">In manufacturing, precision, efficiency, and control are everything. But when it comes to data, many Australian manufacturers are still flying blind. Systems…</p>
+<span class="d">2 June 2025 · 4 min read</span>
+</div>
+</a>
+<a class="card" href="/blog/what-salesforce-buying-informatica-means-for-mid-market-businesses-and-the-future-of-data/" data-kind="article">
+<img src="/assets/blog/covers/what-salesforce-buying-informatica-means-for-mid-market-businesses-and-the-future-of-data.webp" alt="" width="1200" height="800" loading="lazy" style="display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; background: #E3EBFF">
+<div style="padding: 24px 26px 26px; display: flex; flex-direction: column; gap: 10px; flex: 1">
+<span class="meta">Integration</span>
+<span class="t">What Salesforce Buying Informatica Means for Mid-Market Businesses and the Future of Data</span>
+<p class="x">Salesforce's $8 billion acquisition of Informatica is poised to significantly impact mid-market businesses, particularly in Australia. This strategic move aims…</p>
+<span class="d">2 June 2025 · 1 min read</span>
+</div>
+</a>
+<a class="card" href="/blog/automated-billing-reports-with-custom-data-integration/" data-kind="case">
+<img src="/assets/blog/covers/automated-billing-reports-with-custom-data-integration.webp" alt="" width="454" height="341" loading="lazy" style="display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; background: #E3EBFF">
+<div style="padding: 24px 26px 26px; display: flex; flex-direction: column; gap: 10px; flex: 1">
+<span class="meta">Case Study</span>
+<span class="t">Automated Billing Reports with Custom Data Integration</span>
+<p class="x">A professional services business operating across multiple sectors needed a smarter way to manage billing data. Their monthly billing reports were stuck in a…</p>
+<span class="d">30 May 2025 · 2 min read</span>
+</div>
+</a>
+<a class="card" href="/blog/data-lessons-from-australia-s-property-construction-sector/" data-kind="article">
+<img src="/assets/blog/covers/data-lessons-from-australia-s-property-construction-sector.webp" alt="" width="454" height="341" loading="lazy" style="display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; background: #E3EBFF">
+<div style="padding: 24px 26px 26px; display: flex; flex-direction: column; gap: 10px; flex: 1">
+<span class="meta">Data Strategy</span>
+<span class="t">Data Lessons from Australia’s Property &amp; Construction Sector</span>
+<p class="x">In an industry known for razor-thin margins, complex projects, and long lead times, data is no longer a nice-to-have. It is a business imperative. Yet, in our…</p>
+<span class="d">30 May 2025 · 4 min read</span>
+</div>
+</a>
+<a class="card" href="/blog/custom-crm-and-erp-integration-for-a-global-marketing-agency/" data-kind="case">
+<img src="/assets/blog/covers/custom-crm-and-erp-integration-for-a-global-marketing-agency.webp" alt="" width="454" height="341" loading="lazy" style="display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; background: #E3EBFF">
+<div style="padding: 24px 26px 26px; display: flex; flex-direction: column; gap: 10px; flex: 1">
+<span class="meta">Case Study</span>
+<span class="t">Custom CRM (HubSpot) and ERP (Scoro) Integration for a Global Marketing Agency</span>
+<p class="x">A global marketing and production agency delivering large-scale activations for leading consumer brands. With a distributed team and complex deal workflows…</p>
+<span class="d">29 May 2025 · 1 min read</span>
+</div>
+</a>
+<a class="card" href="/blog/power-bi-training-and-enablement-across-the-enterprise/" data-kind="case">
+<img src="/assets/blog/covers/power-bi-training-and-enablement-across-the-enterprise.webp" alt="" width="454" height="341" loading="lazy" style="display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; background: #E3EBFF">
+<div style="padding: 24px 26px 26px; display: flex; flex-direction: column; gap: 10px; flex: 1">
+<span class="meta">Case Study</span>
+<span class="t">Power BI Training and Enablement Across the Enterprise</span>
+<p class="x">A leading automotive manufacturer in Australia with a strong national footprint and a commitment to operational excellence. The business operates across…</p>
+<span class="d">29 May 2025 · 2 min read</span>
+</div>
+</a>
+<a class="card" href="/blog/the-real-payoff-what-happens-when-you-truly-connect-your-crm-erp-and-financial-systems/" data-kind="article">
+<img src="/assets/blog/covers/the-real-payoff-what-happens-when-you-truly-connect-your-crm-erp-and-financial-systems.webp" alt="" width="454" height="341" loading="lazy" style="display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; background: #E3EBFF">
+<div style="padding: 24px 26px 26px; display: flex; flex-direction: column; gap: 10px; flex: 1">
+<span class="meta">Integration</span>
+<span class="t">The Real Payoff: What Happens When You Truly Connect Your CRM, ERP, and Financial Systems</span>
+<p class="x">Most businesses don’t realise how much value they leave on the table by letting their core systems operate in silos.</p>
+<span class="d">29 May 2025 · 4 min read</span>
+</div>
+</a>
+<a class="card" href="/blog/why-australian-businesses-can-t-afford-to-ignore-data-integration-services/" data-kind="article">
+<img src="/assets/blog/covers/why-australian-businesses-can-t-afford-to-ignore-data-integration-services.webp" alt="" width="454" height="341" loading="lazy" style="display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; background: #E3EBFF">
+<div style="padding: 24px 26px 26px; display: flex; flex-direction: column; gap: 10px; flex: 1">
+<span class="meta">Integration</span>
+<span class="t">Why Australian Businesses Can't Afford to Ignore Data Integration Services</span>
+<p class="x">If you're still running your business on spreadsheets, disconnected systems and manual workarounds, you're already behind.</p>
+<span class="d">29 May 2025 · 3 min read</span>
+</div>
+</a>
+<a class="card" href="/blog/why-every-coo-needs-a-data-strategy-that-actually-works/" data-kind="article">
+<img src="/assets/blog/covers/why-every-coo-needs-a-data-strategy-that-actually-works.webp" alt="" width="454" height="341" loading="lazy" style="display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; background: #E3EBFF">
+<div style="padding: 24px 26px 26px; display: flex; flex-direction: column; gap: 10px; flex: 1">
+<span class="meta">Data Strategy</span>
+<span class="t">Why Every COO Needs a Data Strategy That Actually Works</span>
+<p class="x">If you're a Chief Operating Officer in 2025, you're already under the pump. You're managing operational chaos, balancing cost with service, and being asked to…</p>
+<span class="d">29 May 2025 · 4 min read</span>
+</div>
+</a>
+<a class="card" href="/blog/why-your-data-team-must-think-like-a-business-team/" data-kind="article">
+<img src="/assets/blog/covers/why-your-data-team-must-think-like-a-business-team.webp" alt="" width="454" height="341" loading="lazy" style="display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; background: #E3EBFF">
+<div style="padding: 24px 26px 26px; display: flex; flex-direction: column; gap: 10px; flex: 1">
+<span class="meta">Data-as-a-Service</span>
+<span class="t">Why Your Data Team Must Think Like a Business Team</span>
+<p class="x">For mid-market and emerging businesses, data is no longer a luxury. It's a necessity. But having a data team isn't enough. To truly unlock value, your data…</p>
+<span class="d">29 May 2025 · 5 min read</span>
+</div>
+</a>
+<a class="card" href="/blog/data-integration-services-in-australia-why-it-matters-and-how-to-get-it-right/" data-kind="article">
+<img src="/assets/blog/covers/data-integration-services-in-australia-why-it-matters-and-how-to-get-it-right.webp" alt="" width="454" height="341" loading="lazy" style="display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; background: #E3EBFF">
+<div style="padding: 24px 26px 26px; display: flex; flex-direction: column; gap: 10px; flex: 1">
+<span class="meta">Integration</span>
+<span class="t">Data Integration Services in Australia: Why It Matters and How to Get It Right</span>
+<p class="x">As more Australian businesses embrace digital tools, cloud apps, and software as a service platforms, the challenge isn’t finding data, it’s bringing it…</p>
+<span class="d">26 May 2025 · 4 min read</span>
+</div>
+</a>
+<a class="card" href="/blog/data-warehouse-for-finance-teams/" data-kind="article">
+<img src="/assets/blog/covers/data-warehouse-for-finance-teams.webp" alt="" width="454" height="341" loading="lazy" style="display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; background: #E3EBFF">
+<div style="padding: 24px 26px 26px; display: flex; flex-direction: column; gap: 10px; flex: 1">
+<span class="meta">Data Warehouse</span>
+<span class="t">Data warehouse for finance teams</span>
+<p class="x">Finance teams in small to medium businesses often juggle spreadsheets, local files and manual reports. That scatter of data can lead to:</p>
+<span class="d">26 May 2025 · 2 min read</span>
+</div>
+</a>
+<a class="card" href="/blog/how-to-build-a-dashboard-from-multiple-data-sources/" data-kind="article">
+<img src="/assets/blog/covers/how-to-build-a-dashboard-from-multiple-data-sources.webp" alt="" width="454" height="341" loading="lazy" style="display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; background: #E3EBFF">
+<div style="padding: 24px 26px 26px; display: flex; flex-direction: column; gap: 10px; flex: 1">
+<span class="meta">Dashboards</span>
+<span class="t">How to Build a Dashboard from Multiple Data Sources</span>
+<p class="x">Bringing data together from different systems into one dashboard is one of the most effective ways to improve business decision-making. When teams can view…</p>
+<span class="d">26 May 2025 · 4 min read</span>
+</div>
+</a>
+<a class="card" href="/blog/making-data-work-for-you-what-every-sme-needs-to-know-about-analytics/" data-kind="article">
+<img src="/assets/blog/covers/making-data-work-for-you-what-every-sme-needs-to-know-about-analytics.webp" alt="" width="1200" height="675" loading="lazy" style="display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; background: #E3EBFF">
+<div style="padding: 24px 26px 26px; display: flex; flex-direction: column; gap: 10px; flex: 1">
+<span class="meta">Data Strategy</span>
+<span class="t">Making Data Work for You: What Every SME Needs to Know About Analytics</span>
+<p class="x">In this video, Pentify Insights co-founder Tom Clements joins the "Practice Makes Perfect" series to break down what data and analytics really means for small…</p>
+<span class="d">26 May 2025 · 1 min read</span>
+</div>
+</a>
+<a class="card" href="/blog/too-much-manual-reporting-here-s-how-to-fix-it-without-hiring-more-analysts/" data-kind="article">
+<img src="/assets/blog/covers/too-much-manual-reporting-here-s-how-to-fix-it-without-hiring-more-analysts.webp" alt="" width="454" height="341" loading="lazy" style="display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; background: #E3EBFF">
+<div style="padding: 24px 26px 26px; display: flex; flex-direction: column; gap: 10px; flex: 1">
+<span class="meta">Automation</span>
+<span class="t">Too Much Manual Reporting? Here’s How to Fix It Without Hiring More Analysts</span>
+<p class="x">If you’re a CFO, COO, or operations lead, you’ve likely heard this complaint: "We spend too much time on manual reporting."</p>
+<span class="d">26 May 2025 · 4 min read</span>
+</div>
+</a>
+<a class="card" href="/blog/why-the-month-end-close-still-takes-too-long-and-what-to-do-about-it/" data-kind="article">
+<img src="/assets/blog/covers/why-the-month-end-close-still-takes-too-long-and-what-to-do-about-it.webp" alt="" width="454" height="341" loading="lazy" style="display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; background: #E3EBFF">
+<div style="padding: 24px 26px 26px; display: flex; flex-direction: column; gap: 10px; flex: 1">
+<span class="meta">Automation</span>
+<span class="t">Why the Month-End Close Still Takes Too Long (And What to Do About It)</span>
+<p class="x">For finance teams, few things are more stressful than a slow month-end close.</p>
+<span class="d">26 May 2025 · 3 min read</span>
+</div>
+</a>
+<a class="card" href="/blog/stop-wasting-time-on-excel-reports-a-smarter-way-to-automate-finance-reporting/" data-kind="article">
+<img src="/assets/blog/covers/stop-wasting-time-on-excel-reports-a-smarter-way-to-automate-finance-reporting.webp" alt="" width="454" height="341" loading="lazy" style="display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; background: #E3EBFF">
+<div style="padding: 24px 26px 26px; display: flex; flex-direction: column; gap: 10px; flex: 1">
+<span class="meta">Automation</span>
+<span class="t">Stop Wasting Time on Excel Reports: A Smarter Way to Automate Finance Reporting</span>
+<p class="x">If you're a CFO or finance leader still relying on Excel to run critical reporting, you're not alone, but you’re also not set up for the speed and complexity…</p>
+<span class="d">23 May 2025 · 4 min read</span>
+</div>
+</a>
+<a class="card" href="/blog/how-cfos-can-finally-get-real-time-dashboards-without-more-headcount/" data-kind="article">
+<img src="/assets/blog/covers/how-cfos-can-finally-get-real-time-dashboards-without-more-headcount.webp" alt="" width="454" height="341" loading="lazy" style="display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; background: #E3EBFF">
+<div style="padding: 24px 26px 26px; display: flex; flex-direction: column; gap: 10px; flex: 1">
+<span class="meta">Dashboards</span>
+<span class="t">How CFOs Can Finally Get Real-Time Dashboards Without More Headcount</span>
+<p class="x">If you’re a CFO, you already know the pain of relying on manual reports, inconsistent data, and teams spending hours each week chasing numbers.</p>
+<span class="d">22 May 2025 · 2 min read</span>
+</div>
+</a>
+<a class="card" href="/blog/how-to-combine-ga4-and-hubspot-in-one-dashboard-with-real-examples/" data-kind="article">
+<img src="/assets/blog/covers/how-to-combine-ga4-and-hubspot-in-one-dashboard-with-real-examples.webp" alt="" width="454" height="341" loading="lazy" style="display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; background: #E3EBFF">
+<div style="padding: 24px 26px 26px; display: flex; flex-direction: column; gap: 10px; flex: 1">
+<span class="meta">Dashboards</span>
+<span class="t">How to Combine GA4 and HubSpot in One Dashboard (With Real Examples)</span>
+<p class="x">If you’re a marketing or growth leader, chances are you’ve got GA4 and HubSpot running side by side. But here’s the problem — they don’t talk to each other.</p>
+<span class="d">22 May 2025 · 3 min read</span>
+</div>
+</a>
+<a class="card" href="/blog/looking-for-a-data-strategy-partner-in-melbourne-here-s-what-to-look-for/" data-kind="article">
+<img src="/assets/blog/covers/looking-for-a-data-strategy-partner-in-melbourne-here-s-what-to-look-for.webp" alt="" width="454" height="341" loading="lazy" style="display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; background: #E3EBFF">
+<div style="padding: 24px 26px 26px; display: flex; flex-direction: column; gap: 10px; flex: 1">
+<span class="meta">Data-as-a-Service</span>
+<span class="t">Looking for a Data Strategy Partner in Melbourne? Here's What to Look For</span>
+<p class="x">If you’re a COO or CFO of a growing business in Melbourne, you already know how crucial data is to decision-making. But knowing you need a data strategy and…</p>
+<span class="d">22 May 2025 · 2 min read</span>
+</div>
+</a>
+<a class="card" href="/blog/making-data-work-for-your-business/" data-kind="article">
+<img src="/assets/blog/covers/making-data-work-for-your-business.webp" alt="" width="454" height="341" loading="lazy" style="display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; background: #E3EBFF">
+<div style="padding: 24px 26px 26px; display: flex; flex-direction: column; gap: 10px; flex: 1">
+<span class="meta">Data Strategy</span>
+<span class="t">Making Data Work for Your Business</span>
+<p class="x">At Pentify Insights, we help mid-market and emerging businesses take control of their data. That could mean setting a clearer strategy, building better…</p>
+<span class="d">22 May 2025 · 1 min read</span>
+</div>
+</a>
+<a class="card" href="/blog/what-is-a-fractional-data-team-and-why-more-coos-are-choosing-this-over-in-house-analysts/" data-kind="article">
+<img src="/assets/blog/covers/what-is-a-fractional-data-team-and-why-more-coos-are-choosing-this-over-in-house-analysts.webp" alt="" width="454" height="341" loading="lazy" style="display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; background: #E3EBFF">
+<div style="padding: 24px 26px 26px; display: flex; flex-direction: column; gap: 10px; flex: 1">
+<span class="meta">Data-as-a-Service</span>
+<span class="t">What Is a Fractional Data Team and Why More COOs Are Choosing This Over In-House Analysts</span>
+<p class="x">As mid-market and emerging businesses look to unlock more value from their data, many COOs are facing a familiar crossroads: should we hire a full-time data…</p>
+<span class="d">22 May 2025 · 4 min read</span>
+</div>
+</a>
+<a class="card" href="/blog/king-of-the-codes-part-ii/" data-kind="article">
+<img src="/assets/blog/covers/king-of-the-codes-part-ii.webp" alt="" width="454" height="341" loading="lazy" style="display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; background: #E3EBFF">
+<div style="padding: 24px 26px 26px; display: flex; flex-direction: column; gap: 10px; flex: 1">
+<span class="meta">Sport Analytics</span>
+<span class="t">King of the Codes – Part II</span>
+<p class="x">It has been over a year since the Chairman of the NRL boldly claimed that the NRL was the number one sporting code in the country, prompting the Pentify team…</p>
+<span class="d">13 May 2025 · 4 min read</span>
+</div>
+</a>
+<a class="card" href="/blog/designing-a-scalable-data-strategy-for-sustainable-growth/" data-kind="case">
+<img src="/assets/blog/covers/designing-a-scalable-data-strategy-for-sustainable-growth.webp" alt="" width="454" height="341" loading="lazy" style="display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; background: #E3EBFF">
+<div style="padding: 24px 26px 26px; display: flex; flex-direction: column; gap: 10px; flex: 1">
+<span class="meta">Case Study</span>
+<span class="t">Designing a Scalable Data Strategy for Sustainable Growth</span>
+<p class="x">Our client is a leading Australian property developer, delivering residential communities and lifestyle-focused developments across Victoria. With a strong…</p>
+<span class="d">10 April 2025 · 2 min read</span>
+</div>
+</a>
+<a class="card" href="/blog/unlocking-key-business-insights-via-automation-and-system-integration/" data-kind="case">
+<img src="/assets/blog/covers/unlocking-key-business-insights-via-automation-and-system-integration.webp" alt="" width="454" height="341" loading="lazy" style="display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; background: #E3EBFF">
+<div style="padding: 24px 26px 26px; display: flex; flex-direction: column; gap: 10px; flex: 1">
+<span class="meta">Case Study</span>
+<span class="t">Unlocking key business insights via automation and system integration</span>
+<p class="x">Our partner is a leading metal products manufacturer based in Melbourne, with a heritage that goes back over 50 years. They provide a wide-range of metal…</p>
+<span class="d">1 April 2025 · 2 min read</span>
+</div>
+</a>
+<a class="card" href="/blog/issue-4-march-2025-newsletter/" data-kind="news">
+<img src="/assets/blog/covers/issue-4-march-2025-newsletter.webp" alt="" width="454" height="341" loading="lazy" style="display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; background: #E3EBFF">
+<div style="padding: 24px 26px 26px; display: flex; flex-direction: column; gap: 10px; flex: 1">
+<span class="meta">Newsletter</span>
+<span class="t">Issue #4: March 2025 Newsletter</span>
+<p class="x">Welcome to the fourth edition of the Pentify Insights newsletter – and what a start to the year it has been!</p>
+<span class="d">18 March 2025 · 3 min read</span>
+</div>
+</a>
+<a class="card" href="/blog/data-as-a-service-the-data-driven-evolution/" data-kind="article">
+<img src="/assets/blog/covers/data-as-a-service-the-data-driven-evolution.webp" alt="" width="454" height="341" loading="lazy" style="display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; background: #E3EBFF">
+<div style="padding: 24px 26px 26px; display: flex; flex-direction: column; gap: 10px; flex: 1">
+<span class="meta">Data-as-a-Service</span>
+<span class="t">Data-as-a-Service: The Data-Driven Evolution</span>
+<p class="x">Data as a Service (DaaS) is a data management and delivery model where organisation data and analytics is managed securely over the internet and delivered…</p>
+<span class="d">4 March 2025 · 1 min read</span>
+</div>
+</a>
+<a class="card" href="/blog/harnessing-the-power-of-data-and-analytics-in-x-plan-for-advice-firms/" data-kind="article">
+<img src="/assets/blog/covers/harnessing-the-power-of-data-and-analytics-in-x-plan-for-advice-firms.webp" alt="" width="1200" height="1500" loading="lazy" style="display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; background: #E3EBFF">
+<div style="padding: 24px 26px 26px; display: flex; flex-direction: column; gap: 10px; flex: 1">
+<span class="meta">Data Strategy</span>
+<span class="t">Harnessing the power of data and analytics in X-Plan for advice firms</span>
+<p class="x">We’re thrilled to share a white paper we’ve developed in collaboration with BetaShares, focusing on how small to medium financial planning practices can get…</p>
+<span class="d">4 March 2025 · 1 min read</span>
+</div>
+</a>
+<a class="card" href="/blog/automating-processes-driving-operational-efficiency/" data-kind="case">
+<img src="/assets/blog/covers/automating-processes-driving-operational-efficiency.webp" alt="" width="454" height="341" loading="lazy" style="display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; background: #E3EBFF">
+<div style="padding: 24px 26px 26px; display: flex; flex-direction: column; gap: 10px; flex: 1">
+<span class="meta">Case Study</span>
+<span class="t">Automating processes driving operational efficiency</span>
+<p class="x">Our partner is one of Australia's major financial institutions, providing a wide range of banking and financial services to individuals, businesses, and…</p>
+<span class="d">3 March 2025 · 1 min read</span>
+</div>
+</a>
+<a class="card" href="/blog/automation-of-costing-model-freeing-up-key-capacity/" data-kind="case">
+<img src="/assets/blog/covers/automation-of-costing-model-freeing-up-key-capacity.webp" alt="" width="454" height="341" loading="lazy" style="display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; background: #E3EBFF">
+<div style="padding: 24px 26px 26px; display: flex; flex-direction: column; gap: 10px; flex: 1">
+<span class="meta">Case Study</span>
+<span class="t">Automation of costing model freeing up key capacity</span>
+<p class="x">Based in Melbourne, our partner is an innovative contract manufacturer specialising in developing products for a wide range of customers. With over 60 years'…</p>
+<span class="d">3 March 2025 · 1 min read</span>
+</div>
+</a>
+<a class="card" href="/blog/case-study-creating-a-single-source-of-truth-with-data-as-a-service-daas/" data-kind="case">
+<img src="/assets/blog/covers/case-study-creating-a-single-source-of-truth-with-data-as-a-service-daas.webp" alt="" width="454" height="341" loading="lazy" style="display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; background: #E3EBFF">
+<div style="padding: 24px 26px 26px; display: flex; flex-direction: column; gap: 10px; flex: 1">
+<span class="meta">Case Study</span>
+<span class="t">Creating a single-source-of-truth with Data-as-a-Service (DaaS)</span>
+<p class="x">Our partner is an Australian business specialising in innovative novated leasing solutions, tailored to meet the diverse needs of both individuals and…</p>
+<span class="d">3 March 2025 · 1 min read</span>
+</div>
+</a>
+<a class="card" href="/blog/decision-making-enablement-with-simplicity-and-timeliness/" data-kind="case">
+<img src="/assets/blog/covers/decision-making-enablement-with-simplicity-and-timeliness.webp" alt="" width="454" height="341" loading="lazy" style="display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; background: #E3EBFF">
+<div style="padding: 24px 26px 26px; display: flex; flex-direction: column; gap: 10px; flex: 1">
+<span class="meta">Case Study</span>
+<span class="t">Decision-making enablement with simplicity and timeliness</span>
+<p class="x">Based in Montreal, our partner is a leading Canadian e-Commerce company specialising in a wide range of products, with a primary focus on entertainment items…</p>
+<span class="d">3 March 2025 · 1 min read</span>
+</div>
+</a>
+<a class="card" href="/blog/establishing-best-practice-data-management-for-our-facilities-partner/" data-kind="case">
+<img src="/assets/blog/covers/establishing-best-practice-data-management-for-our-facilities-partner.webp" alt="" width="454" height="341" loading="lazy" style="display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; background: #E3EBFF">
+<div style="padding: 24px 26px 26px; display: flex; flex-direction: column; gap: 10px; flex: 1">
+<span class="meta">Case Study</span>
+<span class="t">Establishing best practice data management for our facilities partner</span>
+<p class="x">Based in Tasmania, our partner is emerging as one of the major sports and events venue management businesses in Australia. Over the course of the next 5 years…</p>
+<span class="d">3 March 2025 · 2 min read</span>
+</div>
+</a>
+<a class="card" href="/blog/practical-recommendations-to-optimise-advisor-productivity/" data-kind="case">
+<img src="/assets/blog/covers/practical-recommendations-to-optimise-advisor-productivity.webp" alt="" width="454" height="341" loading="lazy" style="display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; background: #E3EBFF">
+<div style="padding: 24px 26px 26px; display: flex; flex-direction: column; gap: 10px; flex: 1">
+<span class="meta">Case Study</span>
+<span class="t">Practical recommendations to optimise advisor productivity</span>
+<p class="x">Our client is a leading Australian fund manager specializing in exchange traded funds (ETFs). The firm manages over $35 billion in assets across more than 90…</p>
+<span class="d">3 March 2025 · 2 min read</span>
+</div>
+</a>
+<a class="card" href="/blog/review-of-current-it-operating-model-delivering-seamless-operational/" data-kind="case">
+<img src="/assets/blog/covers/review-of-current-it-operating-model-delivering-seamless-operational.webp" alt="" width="454" height="341" loading="lazy" style="display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; background: #E3EBFF">
+<div style="padding: 24px 26px 26px; display: flex; flex-direction: column; gap: 10px; flex: 1">
+<span class="meta">Case Study</span>
+<span class="t">Review of current IT operating model delivering seamless operational</span>
+<p class="x">Our partner, situated in a major cosmopolitan city in Australia, stands as a distinguished academic institution celebrated for its pioneering research and…</p>
+<span class="d">3 March 2025 · 1 min read</span>
+</div>
+</a>
+<a class="card" href="/blog/streamlining-data-integration-during-a-divestment/" data-kind="case">
+<img src="/assets/blog/covers/streamlining-data-integration-during-a-divestment.webp" alt="" width="454" height="341" loading="lazy" style="display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; background: #E3EBFF">
+<div style="padding: 24px 26px 26px; display: flex; flex-direction: column; gap: 10px; flex: 1">
+<span class="meta">Case Study</span>
+<span class="t">Streamlining data integration during a divestment</span>
+<p class="x">Based in Melbourne, our partner is an innovative contract manufacturer specialising in developing products for a wide range of customers. With over 60 years'…</p>
+<span class="d">3 March 2025 · 1 min read</span>
+</div>
+</a>
+<a class="card" href="/blog/issue-3-october-2024-newsletter/" data-kind="news">
+<img src="/assets/blog/covers/issue-3-october-2024-newsletter.webp" alt="" width="454" height="341" loading="lazy" style="display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; background: #E3EBFF">
+<div style="padding: 24px 26px 26px; display: flex; flex-direction: column; gap: 10px; flex: 1">
+<span class="meta">Newsletter</span>
+<span class="t">Issue #3: October 2024 Newsletter</span>
+<p class="x">Welcome to the third edition of the Pentify Insights newsletter</p>
+<span class="d">1 October 2024 · 4 min read</span>
+</div>
+</a>
+<a class="card" href="/blog/out-with-the-old-and-in-with-the-new/" data-kind="article">
+<img src="/assets/blog/covers/out-with-the-old-and-in-with-the-new.webp" alt="" width="454" height="341" loading="lazy" style="display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; background: #E3EBFF">
+<div style="padding: 24px 26px 26px; display: flex; flex-direction: column; gap: 10px; flex: 1">
+<span class="meta">Data Strategy</span>
+<span class="t">Out with the old, and in with the new?</span>
+<p class="x">A new financial year means new objectives, new projects, and new budgets. However, one part of the business that rarely gets given new thought to is your data…</p>
+<span class="d">19 July 2024 · 3 min read</span>
+</div>
+</a>
+<a class="card" href="/blog/issue-2-july-2024-newsletter/" data-kind="news">
+<img src="/assets/blog/covers/issue-2-july-2024-newsletter.webp" alt="" width="454" height="295" loading="lazy" style="display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; background: #E3EBFF">
+<div style="padding: 24px 26px 26px; display: flex; flex-direction: column; gap: 10px; flex: 1">
+<span class="meta">Newsletter</span>
+<span class="t">Issue #2: July 2024 Newsletter</span>
+<p class="x">Welcome to the second edition of the Pentify Insights newsletter</p>
+<span class="d">1 July 2024 · 3 min read</span>
+</div>
+</a>
+<a class="card" href="/blog/issued-1-april-2024-newsletter/" data-kind="news">
+<img src="/assets/blog/covers/issued-1-april-2024-newsletter.webp" alt="" width="574" height="431" loading="lazy" style="display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; background: #E3EBFF">
+<div style="padding: 24px 26px 26px; display: flex; flex-direction: column; gap: 10px; flex: 1">
+<span class="meta">Newsletter</span>
+<span class="t">Issued #1: April 2024 Newsletter</span>
+<p class="x">Welcome to the first edition of the Pentify Insights newsletter! Each month, we'll share updates on our projects, highlight our partners' successes, and…</p>
+<span class="d">1 April 2024 · 2 min read</span>
+</div>
+</a>
+<a class="card" href="/blog/king-of-the-codes/" data-kind="article">
+<img src="/assets/blog/covers/king-of-the-codes.webp" alt="" width="454" height="341" loading="lazy" style="display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; background: #E3EBFF">
+<div style="padding: 24px 26px 26px; display: flex; flex-direction: column; gap: 10px; flex: 1">
+<span class="meta">Sport Analytics</span>
+<span class="t">King of the Codes</span>
+<p class="x">Growing up in Australia, it is almost impossible to not have at least some interest in sport. The warm climate driving our outdoor lifestyle, our competitive…</p>
+<span class="d">18 March 2024 · 6 min read</span>
+</div>
+</a>
+<a class="card" href="/blog/developing-a-data-driven-culture/" data-kind="article">
+<img src="/assets/blog/covers/developing-a-data-driven-culture.webp" alt="" width="454" height="341" loading="lazy" style="display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; background: #E3EBFF">
+<div style="padding: 24px 26px 26px; display: flex; flex-direction: column; gap: 10px; flex: 1">
+<span class="meta">Data Strategy</span>
+<span class="t">Developing a Data-Driven Culture</span>
+<p class="x">At Pentify, we know in the dynamic landscape of today's business environment, data has become crucial for innovation, enhancing decision-making, and driving…</p>
+<span class="d">26 February 2024 · 2 min read</span>
+</div>
+</a>
+<a class="card" href="/blog/the-importance-of-data-governance-the-horizon-it-scandal/" data-kind="article">
+<img src="/assets/blog/covers/the-importance-of-data-governance-the-horizon-it-scandal.webp" alt="" width="454" height="341" loading="lazy" style="display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; background: #E3EBFF">
+<div style="padding: 24px 26px 26px; display: flex; flex-direction: column; gap: 10px; flex: 1">
+<span class="meta">Data Governance</span>
+<span class="t">The Importance of Data Governance 'The Horizon IT Scandal'</span>
+<p class="x">In an era where information is power, having the ability to turn data into information as seamlessly as possible has never been more important. It can provide…</p>
+<span class="d">24 January 2024 · 4 min read</span>
+</div>
+</a>
+</div>
+<div style="display: flex; justify-content: center"><button type="button" id="more" class="morebtn" hidden>Show more</button></div>
 </div>
 </section>
+<script>
+(function(){var cards=[].slice.call(document.querySelectorAll("#posts .card")),more=document.getElementById("more"),chips=[].slice.call(document.querySelectorAll(".chip")),filter="all",shown=24;
+function render(){var list=cards.filter(function(c){return filter==="all"||c.dataset.kind===filter});cards.forEach(function(c){c.hidden=true;c.classList.remove("feat")});list.forEach(function(c,i){c.hidden=i>=shown;if(i===0&&filter==="all")c.classList.add("feat")});more.hidden=list.length<=shown;}
+chips.forEach(function(b){b.addEventListener("click",function(){filter=b.dataset.filter;shown=24;chips.forEach(function(x){x.setAttribute("aria-pressed",x===b?"true":"false")});render();})});
+more.addEventListener("click",function(){shown+=24;render();});render();})();
+</script>
 <section id="book" style="background: #2457E6; color: #FFFFFF">
 <div class="wrap" style="padding-top: clamp(56px, 7vw, 88px); padding-bottom: clamp(56px, 7vw, 88px); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 28px">
 <div style="flex: 1 1 560px; min-width: 0; display: flex; flex-direction: column; gap: 12px">
